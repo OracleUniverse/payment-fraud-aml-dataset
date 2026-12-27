@@ -62,12 +62,12 @@ Multi-hop mule-ring detection across device sessions and payment rails, **AML** 
 
 ### Verified Engineering & Domain Rules (`0` Violations)
 * **Relational & Integrity Invariants:** `0` orphan **FK** ("Foreign Key") references across all 6 tables (`100,025` sample rows / `25,000,200` full rows), exact **PK** ("Primary Key") uniqueness, and **SHA-256** ("Secure Hash Algorithm 256-bit") checksums in **ZSTD** ("Zstandard Compression") Parquet.
-* **Banking & KYC Compliance Rules:** Unverified KYC accounts (`kyc_verified = 0`) strictly enforce `daily_limit_usd <= 2500`; `Frozen` accounts emit `0` benign `Settled` transactions; `0` self-loop transfers (`src_account_id != dst_account_id`); `amount_usd > 0` with `~1%` intentional `NULL` drops on `fee_usd`.
-* **Behavioral & Zero-Leakage Controls:** Zipfian high-volume account skew, benign false-positive storms mimicking structuring/device bursts, overlapping transaction amounts (`$2,400–$9,850` vs. normal commercial transfers), non-leaking `analyst_disposition`, and uniform random millisecond **UTC** ("Coordinated Universal Time") timestamps.
+* **Banking & KYC Compliance Rules:** Unverified KYC accounts (`kyc_verified = 0`) strictly enforce `daily_limit_usd <= 2500` and short tenure (`<= 90` days); `pep_flag = 1` maps to `High` (`90%`) / `Medium` (`10%`) risk; `Retail` customers hold only `Checking`/`Savings`; `Frozen`, `Dormant`, and over-limit (`amount_usd > daily_limit_usd`) transfers are strictly `Held`/`Reversed` (`0` `Settled`); `0` self-loop transfers (`src_account_id != dst_account_id`); `0` alert-owner mismatches (`aml_sar_alerts.customer_id == accounts.customer_id`); rail-specific log-normal amounts & fee schedules (`~1%` intentional `NULL` drops on `fee_usd`).
+* **Behavioral & Zero-Leakage Controls:** Zipfian high-volume account skew across both benign and ring entities, salted-hash `device_fingerprint` (`FP-xxxxxxxx`, `0.5207` single-feature AUC), benign false-positive storms, non-leaking `analyst_disposition`, and uniform random millisecond **UTC** ("Coordinated Universal Time") timestamps.
 
 ### Measured Zero-Leakage Benchmark
-* **Single-Table Only (`aml_sar_alerts`):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.7102`**, **PR-AUC** ("Precision-Recall Area Under the Curve") = **`0.1240`**, **Precision@100** ("Precision in Top 100 Ranked Alerts") = **`0.17`**
-* **Temporal `±2h` Cross-Table Join (`aml_sar_alerts` + `device_sessions` + `wire_card_transactions`):** **ROC-AUC** = **`0.9824`**, **PR-AUC** = **`0.6007`**, **Precision@100** = **`0.61`**
+* **Single-Table Only (`aml_sar_alerts`):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.7698`**, **PR-AUC** ("Precision-Recall Area Under the Curve") = **`0.1576`**, **Precision@100** ("Precision in Top 100 Ranked Alerts") = **`0.23`**
+* **Temporal `±2h` Cross-Table Join (`aml_sar_alerts` + `device_sessions` + `wire_card_transactions`):** **ROC-AUC** = **`0.9894`**, **PR-AUC** = **`0.7168`**, **Precision@100** = **`0.73`** *(single-feature leakage audit: `device_fingerprint` = `0.5207`, `customer_id` = `0.5654`)*.
 
 ### Acronym & Technical Glossary
 * **AML / SAR / KYC / PEP:** "Anti-Money Laundering" / "Suspicious Activity Report" / "Know Your Customer" / "Politically Exposed Person"

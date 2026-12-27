@@ -1,1001 +1,1001 @@
 account_id,customer_id,institution_id,account_type,account_status,daily_limit_usd
-1,1,2,Checking,Dormant,1750.44
-2,2,21,Business Operating,Active,86490.12
-3,3,15,Savings,Active,125943.07
-4,4,4,Savings,Active,201434.21
-5,5,21,Savings,Active,102993.91
-6,6,17,Checking,Active,2296.58
-7,7,4,Checking,Active,105276.55
-8,8,17,Checking,Active,49490.29
-9,9,2,Checking,Active,221450.18
-10,10,6,Checking,Active,143147.4
-11,11,12,Checking,Active,167852.0
-12,12,7,Business Operating,Active,198498.18
-13,13,23,Merchant Settlement,Active,180241.39
-14,14,22,Merchant Settlement,Active,2413.14
-15,15,16,Savings,Active,236686.36
-16,16,8,Checking,Active,149838.48
-17,17,2,Savings,Active,123673.61
-18,18,24,Checking,Active,1724.64
-19,19,20,Checking,Active,205634.58
-20,20,15,Merchant Settlement,Active,60494.51
-21,21,17,Savings,Active,51884.53
-22,22,1,Checking,Active,197830.89
-23,23,17,Business Operating,Active,222563.7
-24,24,17,Savings,Active,228716.88
-25,25,21,Checking,Active,175355.89
-26,26,16,Business Operating,Active,18786.54
-27,27,24,Savings,Active,75549.41
-28,28,15,Checking,Active,537.52
-29,29,4,Savings,Frozen,166533.76
-30,30,20,Business Operating,Active,36131.46
-31,31,4,Checking,Active,7927.03
-32,32,19,Checking,Active,204546.58
-33,33,4,Checking,Active,242037.51
-34,34,25,Checking,Active,135416.94
-35,35,2,Checking,Active,111735.96
-36,36,20,Checking,Active,26013.68
-37,37,22,Checking,Active,174523.35
-38,38,2,Savings,Active,42918.51
-39,39,18,Checking,Active,91749.97
-40,40,23,Checking,Active,23972.72
-41,41,11,Checking,Active,223120.23
-42,42,5,Savings,Active,23445.66
-43,43,7,Checking,Active,12097.36
-44,44,11,Merchant Settlement,Active,182336.28
-45,45,2,Checking,Dormant,23925.59
-46,46,21,Savings,Active,248060.65
-47,47,21,Checking,Active,41560.34
-48,48,11,Savings,Frozen,234557.91
-49,49,16,Savings,Active,194812.42
-50,50,25,Savings,Active,20563.79
-51,51,15,Checking,Active,144842.9
-52,52,8,Business Operating,Active,156550.44
-53,53,7,Checking,Active,177793.11
-54,54,17,Savings,Frozen,21306.25
-55,55,7,Checking,Active,96902.44
-56,56,23,Savings,Active,43763.02
-57,57,12,Merchant Settlement,Active,161301.58
-58,58,14,Merchant Settlement,Active,133257.91
-59,59,21,Savings,Active,124046.81
-60,60,2,Checking,Active,122193.46
-61,61,17,Checking,Active,212141.94
-62,62,23,Checking,Active,113392.26
-63,63,11,Checking,Active,208830.76
-64,64,10,Checking,Active,164675.86
-65,65,12,Checking,Active,226605.66
-66,66,12,Checking,Active,249833.92
-67,67,7,Checking,Active,172501.17
-68,68,9,Savings,Dormant,53596.67
-69,69,9,Savings,Active,28921.28
-70,70,25,Merchant Settlement,Active,112246.77
-71,71,4,Checking,Active,141335.81
-72,72,9,Checking,Active,231780.06
-73,73,10,Checking,Active,143704.61
-74,74,22,Savings,Active,86596.99
-75,75,17,Business Operating,Active,125742.99
-76,76,11,Checking,Active,35120.78
-77,77,18,Checking,Active,93434.27
-78,78,9,Checking,Active,191913.3
-79,79,14,Checking,Active,128307.04
-80,80,3,Business Operating,Active,144010.31
-81,81,4,Checking,Active,167436.18
-82,82,19,Checking,Active,208338.38
-83,83,13,Checking,Active,52037.12
-84,84,22,Savings,Active,22353.96
-85,85,15,Business Operating,Active,241201.6
-86,86,25,Checking,Active,51435.68
-87,87,24,Business Operating,Active,193785.71
-88,88,17,Checking,Active,233643.51
-89,89,16,Savings,Active,161100.17
-90,90,18,Checking,Active,197927.27
-91,91,12,Checking,Active,28234.74
-92,92,1,Savings,Active,49080.64
-93,93,9,Checking,Active,216879.44
-94,94,6,Checking,Active,199239.24
-95,95,25,Checking,Active,79902.17
-96,96,13,Checking,Active,61245.52
-97,97,7,Checking,Active,10286.09
-98,98,15,Checking,Active,195013.45
-99,99,13,Checking,Active,44482.26
-100,100,21,Business Operating,Active,206948.05
-101,101,9,Business Operating,Active,44255.58
-102,102,6,Business Operating,Active,33547.17
-103,103,1,Checking,Active,85863.98
-104,104,3,Business Operating,Active,48344.83
-105,105,12,Savings,Active,201984.89
-106,106,18,Checking,Active,215946.89
-107,107,21,Savings,Active,212407.13
-108,108,14,Merchant Settlement,Active,214540.42
-109,109,23,Savings,Active,50819.0
-110,110,7,Savings,Active,142704.78
-111,111,21,Business Operating,Active,128158.61
-112,112,5,Savings,Active,149641.3
-113,113,20,Checking,Active,18084.76
-114,114,12,Business Operating,Active,199701.24
-115,115,10,Checking,Active,39674.88
-116,116,18,Business Operating,Active,40798.96
-117,117,12,Checking,Active,192337.16
-118,118,13,Savings,Active,230513.46
-119,119,3,Savings,Active,16810.5
-120,120,12,Checking,Active,26078.78
-121,121,22,Business Operating,Active,178945.41
-122,122,11,Savings,Dormant,101507.41
-123,123,3,Checking,Active,96208.02
-124,124,2,Checking,Active,238550.5
-125,125,4,Checking,Dormant,16646.62
-126,126,14,Merchant Settlement,Active,211773.32
-127,127,24,Checking,Active,243624.74
-128,128,4,Checking,Active,210108.92
-129,129,1,Checking,Active,86564.38
-130,130,7,Checking,Active,15832.84
-131,131,14,Savings,Active,63427.51
-132,132,24,Savings,Active,46818.77
-133,133,21,Checking,Active,232060.22
-134,134,20,Business Operating,Active,167934.48
-135,135,15,Business Operating,Active,82374.72
-136,136,23,Savings,Active,244321.89
-137,137,24,Savings,Active,214793.22
-138,138,23,Savings,Active,186957.8
-139,139,7,Checking,Active,220332.94
-140,140,14,Checking,Active,25637.53
-141,141,14,Merchant Settlement,Active,30314.0
-142,142,21,Business Operating,Dormant,248375.34
-143,143,7,Savings,Active,187256.29
-144,144,5,Business Operating,Active,133838.38
-145,145,24,Checking,Active,161993.24
-146,146,16,Business Operating,Frozen,107535.49
-147,147,9,Checking,Active,198633.91
-148,148,19,Business Operating,Active,244912.89
-149,149,6,Checking,Active,22511.99
-150,150,12,Savings,Active,9075.25
-151,151,18,Savings,Active,87730.53
-152,152,8,Business Operating,Active,140315.95
-153,153,1,Savings,Active,33572.89
-154,154,10,Checking,Active,142023.71
-155,155,20,Checking,Active,164824.42
-156,156,6,Savings,Active,144365.05
-157,157,8,Business Operating,Active,48135.89
-158,158,7,Checking,Active,211368.72
-159,159,19,Checking,Active,1909.81
-160,160,7,Savings,Active,246193.64
-161,161,7,Checking,Active,18183.23
-162,162,1,Checking,Active,85972.6
-163,163,24,Checking,Active,39151.7
-164,164,5,Savings,Active,138889.38
-165,165,2,Checking,Active,117989.6
-166,166,10,Checking,Frozen,140373.22
-167,167,12,Checking,Active,59554.16
-168,168,16,Checking,Active,25260.85
-169,169,16,Checking,Active,155788.18
-170,170,10,Checking,Active,242489.83
-171,171,12,Savings,Frozen,172181.75
-172,172,11,Checking,Active,59755.84
-173,173,2,Checking,Active,104537.16
-174,174,1,Checking,Active,138094.66
-175,175,5,Savings,Active,235741.25
-176,176,12,Checking,Active,203353.62
-177,177,18,Business Operating,Active,63248.52
-178,178,15,Merchant Settlement,Active,233787.09
-179,179,6,Business Operating,Active,143870.36
-180,180,8,Business Operating,Active,182498.34
-181,181,9,Merchant Settlement,Active,1905.06
-182,182,6,Checking,Active,132674.79
-183,183,3,Checking,Dormant,2355.11
-184,184,13,Savings,Active,221497.58
-185,185,4,Savings,Active,23232.39
-186,186,19,Checking,Active,122714.64
-187,187,20,Savings,Frozen,210884.86
-188,188,24,Savings,Active,91714.37
-189,189,10,Savings,Dormant,197013.74
-190,190,22,Checking,Active,249150.73
-191,191,7,Savings,Active,239285.87
-192,192,14,Savings,Active,173765.38
-193,193,4,Checking,Active,85671.09
-194,194,10,Checking,Active,134202.93
-195,195,19,Checking,Active,111554.22
-196,196,3,Checking,Active,173271.58
-197,197,24,Checking,Active,20761.83
-198,198,4,Checking,Active,91822.3
-199,199,3,Checking,Active,190854.1
-200,200,9,Checking,Active,228651.94
-201,201,6,Checking,Active,132851.4
-202,202,4,Savings,Active,121625.55
-203,203,4,Savings,Dormant,194629.55
-204,204,18,Checking,Active,68136.47
-205,205,23,Savings,Active,92399.94
-206,206,17,Business Operating,Active,54706.85
-207,207,20,Checking,Active,185118.34
-208,208,2,Merchant Settlement,Active,98766.53
-209,209,11,Business Operating,Active,109460.2
-210,210,18,Checking,Active,195611.76
-211,211,24,Checking,Dormant,156113.18
-212,212,17,Savings,Active,60783.15
-213,213,5,Checking,Active,115013.14
-214,214,1,Savings,Active,144379.43
-215,215,3,Savings,Dormant,60599.96
-216,216,23,Checking,Active,155504.6
-217,217,17,Savings,Active,43931.42
-218,218,25,Savings,Active,51775.93
-219,219,9,Checking,Active,1868.04
-220,220,9,Checking,Frozen,16779.33
-221,221,18,Savings,Dormant,10160.59
-222,222,15,Checking,Active,84347.25
-223,223,14,Checking,Active,233022.88
-224,224,9,Savings,Active,232053.8
-225,225,3,Business Operating,Active,75182.04
-226,226,19,Business Operating,Active,174899.95
-227,227,6,Checking,Active,111759.68
-228,228,10,Checking,Active,171047.81
-229,229,12,Savings,Active,148809.39
-230,230,8,Savings,Active,11236.41
-231,231,6,Checking,Active,79233.67
-232,232,13,Merchant Settlement,Active,152391.21
-233,233,14,Checking,Active,143713.1
-234,234,22,Checking,Active,205542.77
-235,235,19,Savings,Active,192127.41
-236,236,6,Business Operating,Active,182561.62
-237,237,3,Savings,Active,234912.31
-238,238,15,Checking,Active,50919.35
-239,239,13,Checking,Active,81761.88
-240,240,22,Checking,Active,94895.7
-241,241,5,Business Operating,Dormant,146724.37
-242,242,14,Checking,Active,29125.15
-243,243,5,Checking,Active,36241.47
-244,244,14,Business Operating,Active,114723.03
-245,245,9,Checking,Active,115669.65
-246,246,18,Business Operating,Active,100179.9
-247,247,24,Savings,Active,219427.12
-248,248,23,Savings,Active,99325.32
-249,249,5,Checking,Active,97857.44
-250,250,25,Merchant Settlement,Active,31108.54
-251,251,24,Savings,Active,23127.56
-252,252,3,Merchant Settlement,Active,174271.49
-253,253,10,Savings,Active,190150.44
-254,254,19,Checking,Active,65402.02
-255,255,3,Checking,Active,103994.31
-256,256,11,Checking,Active,184724.26
-257,257,5,Checking,Active,116800.95
-258,258,25,Merchant Settlement,Dormant,144622.33
-259,259,7,Checking,Active,27653.69
-260,260,17,Checking,Active,115872.86
-261,261,17,Checking,Active,175261.27
-262,262,14,Business Operating,Active,196193.26
-263,263,5,Savings,Active,139432.59
-264,264,12,Savings,Active,58932.13
-265,265,5,Savings,Active,46616.23
-266,266,18,Savings,Active,74975.35
-267,267,3,Savings,Active,158468.54
-268,268,20,Checking,Frozen,192335.21
-269,269,11,Checking,Active,212134.39
-270,270,5,Business Operating,Active,171007.05
-271,271,15,Checking,Active,131691.41
-272,272,7,Checking,Active,223404.94
-273,273,12,Checking,Active,107430.84
-274,274,23,Checking,Active,1997.27
-275,275,17,Merchant Settlement,Active,38760.69
-276,276,2,Business Operating,Active,55113.94
-277,277,8,Savings,Active,206935.73
-278,278,18,Checking,Active,131392.75
-279,279,17,Checking,Active,213784.76
-280,280,20,Checking,Active,235855.98
-281,281,19,Business Operating,Active,79446.52
-282,282,2,Checking,Active,1481.47
-283,283,6,Merchant Settlement,Active,14531.09
-284,284,17,Savings,Active,14811.31
-285,285,18,Checking,Dormant,15075.91
-286,286,6,Savings,Active,12863.86
-287,287,3,Checking,Active,174957.7
-288,288,7,Checking,Active,108661.15
-289,289,25,Checking,Active,45113.68
-290,290,3,Checking,Active,241176.67
-291,291,3,Savings,Active,15624.82
-292,292,14,Business Operating,Active,236367.78
-293,293,6,Checking,Active,109519.13
-294,294,22,Savings,Active,162878.21
-295,295,24,Checking,Active,168503.07
-296,296,14,Checking,Active,191189.13
-297,297,4,Checking,Active,125676.28
-298,298,12,Savings,Frozen,97269.34
-299,299,9,Checking,Active,53888.53
-300,300,14,Checking,Active,153378.61
-301,301,23,Checking,Dormant,166980.52
-302,302,4,Checking,Active,181540.09
-303,303,19,Checking,Active,64243.74
-304,304,4,Merchant Settlement,Active,197003.37
-305,305,3,Checking,Active,51003.09
-306,306,19,Savings,Active,76620.8
-307,307,20,Checking,Active,126278.49
-308,308,19,Business Operating,Active,55190.51
-309,309,23,Savings,Active,58412.86
-310,310,2,Checking,Active,233683.01
-311,311,23,Checking,Active,165748.59
-312,312,9,Checking,Active,193311.7
-313,313,19,Checking,Active,181493.86
-314,314,3,Savings,Active,63358.71
-315,315,3,Savings,Active,44523.72
-316,316,11,Merchant Settlement,Active,15852.63
-317,317,19,Checking,Active,68964.69
-318,318,2,Checking,Active,196277.25
-319,319,24,Merchant Settlement,Active,28944.64
-320,320,9,Savings,Active,130776.65
-321,321,25,Checking,Active,165877.67
-322,322,17,Checking,Active,188566.78
-323,323,12,Savings,Frozen,166913.11
-324,324,20,Checking,Active,235569.24
-325,325,5,Merchant Settlement,Active,130797.56
-326,326,15,Savings,Active,10362.14
-327,327,1,Checking,Active,81016.07
-328,328,2,Business Operating,Active,121093.81
-329,329,3,Checking,Active,175439.96
-330,330,20,Checking,Active,174241.41
-331,331,18,Checking,Active,229096.42
-332,332,1,Checking,Dormant,73110.26
-333,333,13,Checking,Active,117910.26
-334,334,11,Merchant Settlement,Active,33859.61
-335,335,9,Checking,Active,6844.5
-336,336,15,Checking,Active,11394.61
-337,337,22,Savings,Dormant,109875.01
-338,338,3,Savings,Active,139471.61
-339,339,3,Savings,Active,11025.83
-340,340,16,Checking,Active,78025.98
-341,341,21,Savings,Active,34503.34
-342,342,15,Checking,Active,49883.42
-343,343,21,Business Operating,Active,90526.65
-344,344,16,Checking,Active,147284.58
-345,345,7,Checking,Frozen,207809.7
-346,346,1,Merchant Settlement,Active,81877.47
-347,347,7,Checking,Active,24721.49
-348,348,16,Savings,Active,8442.0
-349,349,8,Business Operating,Active,163756.96
-350,350,21,Checking,Active,242110.13
-351,351,3,Checking,Active,23390.67
-352,352,19,Checking,Dormant,731.54
-353,353,17,Merchant Settlement,Active,531.01
-354,354,22,Checking,Active,112685.84
-355,355,22,Merchant Settlement,Active,63659.36
-356,356,18,Checking,Active,214357.29
-357,357,9,Savings,Active,971.58
-358,358,24,Checking,Active,247805.46
-359,359,25,Checking,Active,147081.31
-360,360,6,Merchant Settlement,Active,43412.77
-361,361,23,Checking,Active,211776.77
-362,362,24,Business Operating,Active,72760.86
-363,363,17,Business Operating,Active,214315.21
-364,364,14,Checking,Active,181390.87
-365,365,3,Savings,Active,185280.96
-366,366,19,Savings,Active,51056.23
-367,367,13,Checking,Active,22875.72
-368,368,12,Checking,Active,6580.16
-369,369,23,Business Operating,Active,179439.9
-370,370,21,Checking,Active,38496.56
-371,371,7,Checking,Active,140256.28
-372,372,8,Savings,Dormant,180447.98
-373,373,15,Business Operating,Active,30558.09
-374,374,15,Checking,Frozen,38656.54
-375,375,9,Checking,Active,249759.56
-376,376,4,Checking,Frozen,152093.28
-377,377,4,Business Operating,Active,143487.3
-378,378,22,Business Operating,Active,13437.16
-379,379,7,Savings,Active,22512.79
-380,380,20,Merchant Settlement,Active,14084.82
-381,381,8,Checking,Frozen,20804.68
-382,382,23,Savings,Active,239355.97
-383,383,22,Checking,Frozen,105466.24
-384,384,16,Checking,Active,221033.49
-385,385,11,Checking,Active,246897.57
-386,386,5,Savings,Active,140933.61
-387,387,11,Business Operating,Active,210368.64
-388,388,23,Savings,Active,208003.65
-389,389,21,Checking,Active,98177.72
-390,390,5,Business Operating,Active,65009.54
-391,391,25,Savings,Active,242658.69
-392,392,14,Business Operating,Active,29838.46
-393,393,20,Checking,Active,143949.44
-394,394,13,Checking,Active,44006.78
-395,395,8,Checking,Active,69008.47
-396,396,3,Checking,Active,51726.98
-397,397,23,Checking,Active,221619.24
-398,398,25,Savings,Active,176128.05
-399,399,13,Savings,Active,210536.11
-400,400,10,Checking,Active,141000.31
-401,401,1,Business Operating,Active,162692.87
-402,402,23,Business Operating,Frozen,52884.05
-403,403,16,Savings,Frozen,110552.05
-404,404,18,Merchant Settlement,Active,118028.63
-405,405,24,Business Operating,Active,236654.32
-406,406,16,Checking,Active,153966.37
-407,407,24,Merchant Settlement,Active,209950.0
-408,408,20,Checking,Active,174810.28
-409,409,5,Checking,Active,35416.27
-410,410,16,Checking,Active,225611.95
-411,411,2,Checking,Active,190502.6
-412,412,13,Business Operating,Active,122240.73
-413,413,21,Business Operating,Active,155982.97
-414,414,18,Checking,Active,160346.78
-415,415,11,Savings,Active,47133.82
-416,416,1,Savings,Active,84585.82
-417,417,11,Checking,Active,141993.92
-418,418,17,Checking,Active,168517.54
-419,419,16,Checking,Dormant,64787.03
-420,420,16,Savings,Active,75180.35
-421,421,16,Business Operating,Active,208926.34
-422,422,14,Checking,Active,34989.47
-423,423,10,Business Operating,Active,94102.95
-424,424,21,Savings,Active,240802.87
-425,425,17,Savings,Active,72987.46
-426,426,8,Savings,Active,245901.12
-427,427,9,Merchant Settlement,Active,35792.46
-428,428,12,Savings,Active,96763.92
-429,429,16,Business Operating,Active,106665.55
-430,430,1,Checking,Active,116399.12
-431,431,6,Merchant Settlement,Active,76672.46
-432,432,24,Business Operating,Active,233816.11
-433,433,21,Merchant Settlement,Active,110267.49
-434,434,2,Checking,Dormant,110963.91
-435,435,10,Checking,Active,157206.35
-436,436,12,Business Operating,Active,42247.56
-437,437,14,Checking,Active,215380.03
-438,438,10,Checking,Active,207907.76
-439,439,15,Business Operating,Active,138554.77
-440,440,2,Checking,Active,151653.21
-441,441,6,Checking,Active,93315.78
-442,442,10,Business Operating,Active,49303.74
-443,443,9,Checking,Active,162653.4
-444,444,16,Business Operating,Active,65742.01
-445,445,3,Checking,Active,99204.37
-446,446,22,Checking,Active,30195.94
-447,447,25,Savings,Active,173385.02
-448,448,24,Business Operating,Active,64877.75
-449,449,25,Checking,Active,1514.43
-450,450,2,Checking,Active,6602.22
-451,451,4,Checking,Active,36358.0
-452,452,22,Savings,Active,172686.71
-453,453,2,Checking,Active,221763.95
-454,454,1,Business Operating,Active,201489.38
-455,455,23,Checking,Active,234054.39
-456,456,6,Savings,Active,232944.69
-457,457,3,Merchant Settlement,Active,69259.45
-458,458,23,Savings,Active,51071.49
-459,459,23,Savings,Active,156179.61
-460,460,20,Business Operating,Active,34076.01
-461,461,18,Checking,Active,229333.98
-462,462,13,Savings,Active,114400.52
-463,463,3,Business Operating,Active,89590.55
-464,464,2,Savings,Active,38940.21
-465,465,7,Business Operating,Active,249608.87
-466,466,13,Business Operating,Active,68443.5
-467,467,15,Savings,Active,111592.48
-468,468,24,Checking,Active,91517.09
-469,469,3,Savings,Active,248130.39
-470,470,22,Checking,Active,74158.25
-471,471,22,Savings,Active,98428.48
-472,472,20,Savings,Active,138249.04
-473,473,8,Merchant Settlement,Active,193780.37
-474,474,16,Savings,Active,175872.02
-475,475,25,Checking,Active,235575.97
-476,476,11,Business Operating,Frozen,38143.97
-477,477,18,Checking,Frozen,131619.51
-478,478,15,Savings,Active,137064.42
-479,479,11,Merchant Settlement,Active,39715.33
-480,480,4,Checking,Active,119995.3
-481,481,19,Business Operating,Active,2003.72
-482,482,9,Checking,Active,16323.82
-483,483,17,Checking,Active,236412.7
-484,484,5,Savings,Active,168340.14
-485,485,9,Savings,Active,68175.12
-486,486,16,Checking,Active,147044.3
-487,487,15,Checking,Active,194377.86
-488,488,12,Checking,Active,166744.49
-489,489,12,Checking,Frozen,234601.65
-490,490,20,Savings,Frozen,117870.76
-491,491,4,Checking,Active,201663.25
-492,492,6,Savings,Active,1775.45
-493,493,19,Checking,Dormant,225713.19
-494,494,19,Savings,Active,11950.02
-495,495,3,Checking,Active,157175.35
-496,496,4,Checking,Active,73728.06
-497,497,25,Merchant Settlement,Dormant,1848.13
-498,498,17,Business Operating,Active,951.19
-499,499,2,Business Operating,Active,62503.61
-500,500,17,Merchant Settlement,Active,34430.68
-501,501,1,Checking,Active,17810.29
-502,502,15,Checking,Active,125880.61
-503,503,19,Checking,Active,171717.31
-504,504,1,Business Operating,Active,83963.72
-505,505,18,Business Operating,Active,67562.78
-506,506,19,Checking,Active,144463.93
-507,507,1,Business Operating,Active,140423.44
-508,508,12,Business Operating,Active,82819.35
-509,509,3,Savings,Active,51706.33
-510,510,20,Merchant Settlement,Active,146146.5
-511,511,15,Savings,Active,138674.11
-512,512,6,Checking,Active,122063.18
-513,513,9,Business Operating,Active,230151.87
-514,514,8,Savings,Active,156270.46
-515,515,4,Savings,Active,111595.45
-516,516,19,Checking,Dormant,63346.44
-517,517,14,Checking,Active,196367.81
-518,518,25,Checking,Active,163918.63
-519,519,2,Checking,Frozen,117700.22
-520,520,17,Checking,Active,224344.99
-521,521,5,Savings,Active,59589.69
-522,522,20,Checking,Active,33862.76
-523,523,10,Savings,Active,230976.86
-524,524,18,Savings,Active,241578.46
-525,525,12,Checking,Active,8678.26
-526,526,9,Checking,Active,92965.61
-527,527,1,Checking,Active,12101.34
-528,528,25,Merchant Settlement,Active,37887.49
-529,529,11,Checking,Active,170219.27
-530,530,19,Savings,Active,147479.16
-531,531,7,Checking,Frozen,138548.7
-532,532,17,Checking,Active,58747.87
-533,533,21,Checking,Dormant,218793.28
-534,534,23,Checking,Active,83001.18
-535,535,5,Checking,Active,130217.17
-536,536,19,Savings,Active,238369.78
-537,537,15,Checking,Active,173395.39
-538,538,24,Savings,Active,161383.62
-539,539,3,Checking,Active,157317.78
-540,540,4,Checking,Active,226310.96
-541,541,23,Savings,Active,233042.5
-542,542,13,Checking,Active,196924.84
-543,543,5,Checking,Active,52571.59
-544,544,13,Merchant Settlement,Active,47902.26
-545,545,4,Business Operating,Active,217060.65
-546,546,15,Business Operating,Active,190006.92
-547,547,8,Savings,Active,27136.23
-548,548,10,Savings,Active,127941.8
-549,549,4,Business Operating,Active,188479.92
-550,550,15,Savings,Active,231746.23
-551,551,1,Checking,Active,36979.22
-552,552,15,Savings,Active,52507.58
-553,553,9,Checking,Active,29233.33
-554,554,15,Checking,Active,34093.53
-555,555,3,Checking,Active,122840.39
-556,556,21,Business Operating,Active,19298.73
-557,557,2,Checking,Active,157713.96
-558,558,9,Merchant Settlement,Active,6148.83
-559,559,8,Checking,Active,188044.69
-560,560,10,Savings,Active,117701.55
-561,561,8,Business Operating,Active,243805.55
-562,562,7,Business Operating,Active,100400.24
-563,563,20,Savings,Active,108048.23
-564,564,8,Savings,Active,128150.21
-565,565,24,Checking,Active,152881.05
-566,566,12,Checking,Active,158971.88
-567,567,17,Savings,Active,123161.55
-568,568,16,Checking,Active,188669.82
-569,569,12,Checking,Active,141771.99
-570,570,4,Savings,Active,242158.81
-571,571,24,Checking,Active,127043.37
-572,572,17,Savings,Dormant,9620.91
-573,573,5,Business Operating,Dormant,196806.34
-574,574,5,Checking,Active,41833.32
-575,575,18,Business Operating,Active,171097.91
-576,576,7,Checking,Active,209731.03
-577,577,4,Checking,Active,97064.89
-578,578,7,Savings,Dormant,187484.66
-579,579,12,Savings,Active,246688.23
-580,580,9,Checking,Frozen,112244.63
-581,581,20,Savings,Active,235223.75
-582,582,23,Business Operating,Frozen,216396.59
-583,583,25,Checking,Active,237515.16
-584,584,8,Business Operating,Active,249054.67
-585,585,3,Checking,Active,55461.16
-586,586,1,Business Operating,Active,138232.77
-587,587,10,Savings,Active,164609.53
-588,588,25,Checking,Dormant,14276.83
-589,589,25,Checking,Active,79361.31
-590,590,8,Checking,Active,201926.1
-591,591,24,Savings,Active,164288.9
-592,592,2,Checking,Active,173916.99
-593,593,13,Checking,Active,149474.11
-594,594,1,Checking,Active,139279.24
-595,595,21,Savings,Active,95233.17
-596,596,2,Checking,Active,35511.09
-597,597,11,Checking,Active,82808.57
-598,598,3,Savings,Active,81910.02
-599,599,3,Checking,Active,237018.9
-600,600,8,Business Operating,Active,43898.63
-601,601,16,Savings,Active,108925.64
-602,602,16,Savings,Active,156823.03
-603,603,13,Business Operating,Active,15348.29
-604,604,3,Business Operating,Active,89388.23
-605,605,24,Checking,Active,54120.24
-606,606,25,Savings,Active,151365.85
-607,607,19,Checking,Active,212949.8
-608,608,7,Savings,Active,75835.67
-609,609,15,Savings,Active,30500.75
-610,610,3,Checking,Active,38726.86
-611,611,9,Savings,Active,39550.66
-612,612,15,Checking,Active,230369.16
-613,613,13,Business Operating,Active,198755.82
-614,614,13,Checking,Active,50856.05
-615,615,25,Checking,Active,33728.2
-616,616,25,Checking,Active,59687.61
-617,617,13,Business Operating,Active,162717.62
-618,618,9,Merchant Settlement,Active,221925.6
-619,619,19,Business Operating,Active,154049.71
-620,620,3,Savings,Active,119881.49
-621,621,14,Savings,Dormant,38097.71
-622,622,3,Business Operating,Active,209316.45
-623,623,21,Checking,Active,225287.8
-624,624,22,Checking,Active,32885.19
-625,625,18,Business Operating,Active,229543.4
-626,626,12,Savings,Active,174683.2
-627,627,3,Savings,Active,45074.09
-628,628,9,Checking,Active,14699.12
-629,629,7,Savings,Active,39264.47
-630,630,18,Savings,Active,6614.74
-631,631,24,Checking,Active,28736.05
-632,632,17,Checking,Active,248135.14
-633,633,23,Checking,Active,102391.25
-634,634,14,Checking,Active,132800.34
-635,635,19,Savings,Active,86997.43
-636,636,23,Business Operating,Active,218345.25
-637,637,12,Savings,Active,14955.34
-638,638,24,Business Operating,Active,60589.13
-639,639,2,Checking,Active,15278.84
-640,640,10,Checking,Active,245355.68
-641,641,6,Checking,Active,221223.38
-642,642,3,Savings,Active,215649.93
-643,643,13,Checking,Active,232081.1
-644,644,10,Merchant Settlement,Active,52085.3
-645,645,24,Checking,Active,204039.4
-646,646,25,Business Operating,Active,214660.67
-647,647,11,Checking,Active,59125.48
-648,648,15,Business Operating,Active,189080.84
-649,649,5,Checking,Active,113290.54
-650,650,21,Merchant Settlement,Active,64063.19
-651,651,12,Savings,Active,128165.54
-652,652,25,Savings,Active,9593.79
-653,653,24,Merchant Settlement,Active,180827.45
-654,654,24,Checking,Active,43012.11
-655,655,22,Checking,Active,240297.88
-656,656,8,Savings,Dormant,187548.54
-657,657,7,Business Operating,Active,104983.94
-658,658,18,Merchant Settlement,Active,240541.21
-659,659,6,Checking,Frozen,188359.75
-660,660,9,Business Operating,Active,188683.82
-661,661,24,Checking,Active,111914.82
-662,662,13,Checking,Dormant,77264.55
-663,663,18,Savings,Active,113384.69
-664,664,21,Savings,Dormant,929.4
-665,665,14,Savings,Active,227068.69
-666,666,9,Checking,Active,1927.99
-667,667,7,Checking,Dormant,165390.82
-668,668,10,Checking,Active,151149.59
-669,669,8,Checking,Active,181609.69
-670,670,25,Checking,Active,50962.35
-671,671,15,Checking,Active,209201.13
-672,672,21,Checking,Active,48085.76
-673,673,12,Savings,Active,183417.78
-674,674,15,Checking,Active,64818.35
-675,675,23,Merchant Settlement,Active,6153.76
-676,676,22,Checking,Active,103308.09
-677,677,11,Savings,Active,225862.97
-678,678,12,Business Operating,Active,213922.11
-679,679,25,Savings,Active,29576.4
-680,680,18,Business Operating,Active,48416.79
-681,681,11,Checking,Active,88085.31
-682,682,5,Savings,Active,101178.36
-683,683,16,Business Operating,Active,131511.13
-684,684,21,Savings,Active,163817.72
-685,685,10,Checking,Active,159290.83
-686,686,8,Business Operating,Frozen,13310.56
-687,687,2,Checking,Active,148769.2
-688,688,20,Checking,Active,81777.9
-689,689,11,Checking,Active,212666.61
-690,690,7,Savings,Active,237183.67
-691,691,25,Business Operating,Active,231928.44
-692,692,11,Checking,Active,110623.95
-693,693,5,Checking,Active,223803.98
-694,694,17,Checking,Active,122049.26
-695,695,6,Checking,Active,248976.05
-696,696,9,Business Operating,Active,21157.72
-697,697,12,Savings,Active,126293.73
-698,698,22,Savings,Active,232444.49
-699,699,3,Business Operating,Active,163164.4
-700,700,12,Checking,Active,163479.34
-701,701,10,Checking,Active,84629.98
-702,702,19,Checking,Active,177839.02
-703,703,17,Checking,Active,173346.91
-704,704,12,Checking,Active,10791.19
-705,705,5,Checking,Frozen,213465.83
-706,706,25,Savings,Active,104035.22
-707,707,20,Checking,Active,212047.35
-708,708,12,Savings,Dormant,40630.91
-709,709,22,Checking,Active,115678.85
-710,710,23,Merchant Settlement,Active,223745.11
-711,711,12,Savings,Active,177831.17
-712,712,24,Savings,Active,150642.38
-713,713,15,Savings,Active,241034.77
-714,714,18,Business Operating,Active,194557.96
-715,715,23,Savings,Active,162376.17
-716,716,8,Savings,Dormant,41328.97
-717,717,10,Merchant Settlement,Active,179033.59
-718,718,17,Checking,Active,185721.42
-719,719,10,Business Operating,Active,46547.91
-720,720,1,Business Operating,Active,230325.43
-721,721,14,Savings,Active,123410.48
-722,722,11,Checking,Active,88937.23
-723,723,2,Checking,Active,198253.93
-724,724,1,Business Operating,Active,181354.27
-725,725,7,Business Operating,Active,209873.87
-726,726,25,Business Operating,Active,54497.84
-727,727,22,Merchant Settlement,Active,93838.31
-728,728,3,Savings,Frozen,225403.4
-729,729,2,Checking,Active,216353.03
-730,730,18,Merchant Settlement,Active,240717.17
-731,731,14,Savings,Active,103522.89
-732,732,1,Checking,Active,248139.58
-733,733,15,Savings,Active,125611.4
-734,734,14,Checking,Active,34127.04
-735,735,10,Checking,Frozen,118173.59
-736,736,13,Merchant Settlement,Active,248789.46
-737,737,13,Savings,Active,217772.55
-738,738,25,Savings,Active,23807.32
-739,739,17,Merchant Settlement,Active,234445.65
-740,740,6,Checking,Active,160118.83
-741,741,2,Savings,Active,161079.0
-742,742,1,Checking,Active,66499.44
-743,743,25,Checking,Active,240951.82
-744,744,2,Checking,Active,109023.73
-745,745,9,Checking,Active,38113.49
-746,746,9,Savings,Active,172481.24
-747,747,11,Business Operating,Active,147214.3
-748,748,11,Savings,Active,54222.34
-749,749,5,Checking,Active,183023.95
-750,750,3,Checking,Active,75473.77
-751,751,3,Savings,Active,228017.85
-752,752,7,Business Operating,Active,136238.97
-753,753,17,Checking,Active,140554.96
-754,754,13,Checking,Active,200561.43
-755,755,9,Checking,Active,873.97
-756,756,8,Checking,Active,15913.35
-757,757,4,Checking,Active,104932.94
-758,758,5,Checking,Active,119982.97
-759,759,9,Business Operating,Active,29615.25
-760,760,4,Checking,Active,231288.19
-761,761,1,Business Operating,Active,236901.41
-762,762,21,Business Operating,Active,28307.23
-763,763,22,Merchant Settlement,Active,184640.64
-764,764,2,Savings,Active,11020.17
-765,765,10,Checking,Active,57868.36
-766,766,24,Savings,Active,73982.57
-767,767,11,Checking,Active,212172.52
-768,768,6,Savings,Frozen,231786.97
-769,769,21,Checking,Active,201183.1
-770,770,1,Checking,Active,240938.03
-771,771,21,Checking,Active,98389.53
-772,772,9,Checking,Dormant,62883.5
-773,773,1,Checking,Active,243246.54
-774,774,4,Checking,Dormant,57623.42
-775,775,11,Checking,Active,76875.44
-776,776,23,Checking,Active,63919.69
-777,777,18,Savings,Active,206050.72
-778,778,24,Merchant Settlement,Active,228978.36
-779,779,21,Savings,Active,58596.03
-780,780,19,Checking,Active,18046.59
-781,781,8,Business Operating,Active,155171.01
-782,782,16,Checking,Active,161000.59
-783,783,12,Savings,Active,78892.25
-784,784,2,Savings,Active,20410.81
-785,785,11,Savings,Active,77891.28
-786,786,7,Savings,Active,144808.04
-787,787,4,Savings,Active,49173.97
-788,788,23,Business Operating,Active,155869.14
-789,789,23,Business Operating,Active,163737.0
-790,790,10,Checking,Active,109829.89
-791,791,8,Checking,Active,160907.98
-792,792,3,Checking,Active,144035.08
-793,793,14,Checking,Active,210439.52
-794,794,15,Checking,Active,65079.71
-795,795,8,Merchant Settlement,Frozen,20226.72
-796,796,25,Savings,Active,103126.75
-797,797,25,Savings,Active,49009.59
-798,798,13,Checking,Active,238678.5
-799,799,23,Checking,Active,75742.08
-800,800,4,Merchant Settlement,Active,231068.35
-801,801,18,Checking,Active,69175.45
-802,802,11,Checking,Active,143271.04
-803,803,6,Checking,Active,43439.44
-804,804,3,Checking,Active,182193.72
-805,805,14,Checking,Active,79048.08
-806,806,14,Business Operating,Active,106339.0
-807,807,13,Savings,Active,79577.28
-808,808,18,Checking,Active,47602.18
-809,809,2,Savings,Active,161117.94
-810,810,5,Savings,Active,94771.34
-811,811,9,Savings,Active,209453.22
-812,812,6,Checking,Active,33795.39
-813,813,12,Checking,Active,109980.27
-814,814,17,Savings,Active,155238.48
-815,815,6,Business Operating,Active,199927.41
-816,816,24,Savings,Active,125212.21
-817,817,12,Checking,Active,53638.9
-818,818,1,Checking,Frozen,857.55
-819,819,15,Business Operating,Active,161313.95
-820,820,25,Checking,Active,222217.02
-821,821,6,Business Operating,Dormant,164641.79
-822,822,24,Business Operating,Active,195475.74
-823,823,14,Checking,Active,243104.82
-824,824,3,Business Operating,Active,15689.37
-825,825,22,Checking,Active,94359.84
-826,826,24,Checking,Active,10371.88
-827,827,4,Checking,Active,180457.61
-828,828,7,Business Operating,Active,57084.31
-829,829,17,Savings,Dormant,239049.29
-830,830,9,Checking,Dormant,209354.05
-831,831,13,Savings,Active,197314.18
-832,832,4,Checking,Active,249498.12
-833,833,12,Business Operating,Active,98946.12
-834,834,5,Checking,Active,122844.62
-835,835,21,Business Operating,Active,85394.17
-836,836,20,Checking,Active,57139.77
-837,837,24,Checking,Active,66076.52
-838,838,24,Savings,Active,8631.11
-839,839,11,Savings,Active,118024.81
-840,840,6,Merchant Settlement,Active,221626.23
-841,841,8,Savings,Active,160401.74
-842,842,25,Savings,Active,244804.61
-843,843,5,Merchant Settlement,Active,32644.09
-844,844,14,Merchant Settlement,Active,114979.83
-845,845,7,Checking,Active,181136.62
-846,846,16,Business Operating,Active,75310.06
-847,847,6,Business Operating,Active,142152.48
-848,848,20,Checking,Dormant,247205.6
-849,849,16,Checking,Active,228450.35
-850,850,24,Savings,Active,16395.83
-851,851,7,Checking,Frozen,183266.17
-852,852,21,Checking,Active,144828.58
-853,853,3,Merchant Settlement,Active,48575.58
-854,854,1,Business Operating,Active,160385.41
-855,855,21,Savings,Active,223007.36
-856,856,9,Savings,Frozen,149463.52
-857,857,13,Business Operating,Active,148845.17
-858,858,21,Business Operating,Active,101015.5
-859,859,22,Savings,Active,8973.44
-860,860,13,Checking,Active,102119.64
-861,861,22,Checking,Active,77652.17
-862,862,5,Business Operating,Active,55226.02
-863,863,5,Savings,Active,221618.16
-864,864,11,Merchant Settlement,Active,215016.61
-865,865,11,Savings,Active,72012.35
-866,866,22,Savings,Active,153974.35
-867,867,19,Savings,Active,113054.1
-868,868,8,Checking,Active,84334.81
-869,869,21,Checking,Active,150048.04
-870,870,13,Savings,Active,9281.72
-871,871,1,Checking,Active,728.23
-872,872,10,Merchant Settlement,Dormant,159636.99
-873,873,5,Checking,Active,186926.59
-874,874,10,Savings,Active,195897.09
-875,875,18,Savings,Frozen,2113.36
-876,876,8,Checking,Active,198098.5
-877,877,5,Checking,Active,159386.63
-878,878,1,Checking,Active,48747.98
-879,879,6,Savings,Active,244342.5
-880,880,6,Savings,Active,137769.05
-881,881,6,Checking,Active,180189.7
-882,882,5,Savings,Active,234451.81
-883,883,22,Savings,Active,14243.15
-884,884,10,Savings,Active,179989.84
-885,885,19,Checking,Dormant,44670.22
-886,886,6,Checking,Active,13714.21
-887,887,20,Business Operating,Active,153820.52
-888,888,20,Merchant Settlement,Active,236794.46
-889,889,2,Checking,Active,123346.69
-890,890,19,Savings,Active,6851.21
-891,891,4,Savings,Active,518.77
-892,892,21,Savings,Active,107802.48
-893,893,9,Checking,Active,165072.56
-894,894,17,Checking,Dormant,163398.18
-895,895,5,Checking,Active,234821.89
-896,896,10,Checking,Active,183883.59
-897,897,12,Merchant Settlement,Active,5224.44
-898,898,7,Checking,Active,97342.85
-899,899,17,Savings,Dormant,134143.33
-900,900,3,Checking,Active,45319.1
-901,901,15,Checking,Active,121293.11
-902,902,2,Checking,Active,243218.7
-903,903,19,Checking,Active,205977.14
-904,904,6,Savings,Active,230306.42
-905,905,22,Checking,Active,19258.42
-906,906,4,Savings,Active,73182.61
-907,907,7,Merchant Settlement,Dormant,1789.03
-908,908,16,Business Operating,Active,218006.53
-909,909,22,Checking,Active,29805.39
-910,910,10,Business Operating,Active,2015.99
-911,911,17,Checking,Active,108160.44
-912,912,19,Business Operating,Active,208474.33
-913,913,20,Checking,Active,24238.52
-914,914,5,Savings,Active,209412.23
-915,915,6,Business Operating,Dormant,75941.99
-916,916,24,Merchant Settlement,Active,241462.77
-917,917,15,Checking,Active,31552.18
-918,918,11,Checking,Active,193392.48
-919,919,16,Business Operating,Active,65357.27
-920,920,7,Merchant Settlement,Active,189823.78
-921,921,15,Checking,Active,15250.71
-922,922,21,Savings,Active,54513.28
-923,923,21,Savings,Dormant,104460.1
-924,924,5,Savings,Active,244678.91
-925,925,10,Savings,Active,77646.3
-926,926,13,Business Operating,Active,235965.67
-927,927,4,Savings,Active,213042.6
-928,928,3,Checking,Active,119032.62
-929,929,1,Savings,Active,113772.81
-930,930,8,Business Operating,Active,228384.47
-931,931,13,Savings,Active,208221.54
-932,932,7,Checking,Active,9257.73
-933,933,19,Savings,Dormant,1521.35
-934,934,10,Business Operating,Active,208665.54
-935,935,9,Checking,Active,93125.86
-936,936,1,Checking,Active,219255.03
-937,937,23,Business Operating,Active,167218.15
-938,938,1,Business Operating,Active,43112.53
-939,939,17,Merchant Settlement,Active,136933.89
-940,940,3,Business Operating,Active,249431.73
-941,941,10,Checking,Active,1171.3
-942,942,20,Checking,Active,244569.94
-943,943,20,Checking,Active,68342.41
-944,944,15,Savings,Active,167492.24
-945,945,23,Checking,Active,39419.4
-946,946,9,Checking,Active,222059.31
-947,947,16,Business Operating,Active,103819.37
-948,948,8,Checking,Active,130947.04
-949,949,16,Checking,Active,235181.53
-950,950,20,Checking,Active,118688.6
-951,951,22,Business Operating,Active,81866.6
-952,952,17,Savings,Active,224272.72
-953,953,1,Business Operating,Dormant,91433.64
-954,954,23,Savings,Active,247002.22
-955,955,19,Checking,Active,50707.65
-956,956,22,Merchant Settlement,Frozen,246166.27
-957,957,19,Checking,Active,127618.82
-958,958,5,Savings,Frozen,15508.21
-959,959,11,Savings,Active,157651.11
-960,960,10,Business Operating,Active,219774.67
-961,961,24,Savings,Active,97719.42
-962,962,2,Checking,Active,192428.35
-963,963,7,Savings,Active,9330.86
-964,964,19,Checking,Active,68025.06
-965,965,21,Savings,Active,131374.89
-966,966,9,Savings,Active,104349.12
-967,967,1,Business Operating,Active,73065.09
-968,968,23,Checking,Active,7395.86
-969,969,12,Checking,Active,2348.65
-970,970,16,Savings,Active,215942.33
-971,971,6,Checking,Dormant,210871.13
-972,972,14,Checking,Active,12371.25
-973,973,24,Savings,Active,91525.07
-974,974,23,Merchant Settlement,Active,131637.85
-975,975,3,Merchant Settlement,Active,218481.55
-976,976,17,Savings,Active,87885.65
-977,977,2,Checking,Active,192100.07
-978,978,11,Checking,Active,81544.43
-979,979,16,Merchant Settlement,Active,166886.27
-980,980,1,Checking,Active,180026.32
-981,981,22,Checking,Active,114053.12
-982,982,13,Savings,Active,9033.09
-983,983,4,Merchant Settlement,Active,240983.84
-984,984,20,Checking,Active,192524.37
-985,985,16,Savings,Dormant,109171.52
-986,986,23,Savings,Active,203125.22
-987,987,23,Checking,Active,41424.67
-988,988,19,Business Operating,Active,93956.95
-989,989,6,Checking,Frozen,226391.0
-990,990,22,Savings,Active,232727.53
-991,991,2,Savings,Frozen,125342.08
-992,992,12,Savings,Active,155094.19
-993,993,4,Business Operating,Active,134576.91
-994,994,15,Business Operating,Active,199857.86
-995,995,24,Checking,Active,83716.35
-996,996,14,Checking,Active,65265.26
-997,997,7,Checking,Active,31433.62
-998,998,6,Business Operating,Active,94042.2
-999,999,10,Merchant Settlement,Active,171006.6
-1000,1000,16,Checking,Dormant,155985.12
+1651,1651,24,Checking,Active,209815.36
+2457,2457,12,Checking,Active,84018.32
+2233,2233,9,Savings,Frozen,69754.44
+1946,1946,21,Checking,Active,136962.49
+310,310,2,Business Operating,Active,208692.09
+2342,2342,2,Business Operating,Active,5246.17
+1667,1667,23,Business Operating,Active,187645.13
+1682,1682,19,Business Operating,Active,221973.71
+1188,1188,20,Checking,Active,116100.32
+326,326,15,Checking,Active,200555.97
+1648,1648,11,Checking,Active,135620.5
+2821,1385,2,Checking,Active,105057.71
+3176,1265,19,Checking,Active,187272.71
+788,788,23,Checking,Active,207410.18
+558,558,9,Merchant Settlement,Active,2053.37
+756,756,8,Checking,Active,208063.6
+943,943,20,Savings,Active,213619.12
+1460,1460,17,Checking,Active,53002.82
+3335,605,24,Savings,Active,169710.85
+2561,572,17,Savings,Active,244324.8
+185,185,4,Checking,Active,157750.64
+1972,1972,11,Checking,Active,30505.07
+315,315,3,Checking,Active,202794.74
+1502,1502,24,Savings,Active,206180.7
+1095,1095,10,Checking,Active,47249.33
+1337,1337,23,Checking,Active,178698.34
+694,694,17,Savings,Active,26503.03
+347,347,7,Checking,Active,65151.25
+1615,1615,6,Merchant Settlement,Active,237470.93
+3490,2494,4,Checking,Dormant,101953.95
+3188,2004,8,Savings,Active,207052.16
+1922,1922,8,Business Operating,Active,207785.8
+2351,2351,10,Savings,Active,133623.93
+890,890,19,Savings,Dormant,214078.17
+3298,1971,25,Savings,Active,221024.75
+3078,1514,18,Business Operating,Active,240560.24
+171,171,12,Checking,Active,149559.1
+180,180,8,Merchant Settlement,Active,127113.67
+613,613,13,Checking,Active,222899.14
+2241,2241,21,Checking,Active,8602.71
+1552,1552,17,Business Operating,Active,245212.57
+3064,2003,18,Checking,Active,117984.28
+840,840,6,Merchant Settlement,Active,78784.65
+2091,2091,18,Savings,Active,118448.97
+2072,2072,11,Checking,Active,137028.39
+27,27,24,Merchant Settlement,Active,115911.86
+1923,1923,12,Savings,Dormant,109231.8
+1860,1860,9,Checking,Active,218719.52
+681,681,11,Checking,Active,132442.57
+33,33,4,Savings,Active,228547.15
+71,71,4,Checking,Frozen,76119.22
+323,323,12,Checking,Active,236625.45
+2788,2318,12,Checking,Active,219836.96
+3258,1013,10,Checking,Frozen,184294.42
+1072,1072,19,Checking,Active,103746.2
+52,52,8,Checking,Active,128875.36
+1421,1421,16,Savings,Frozen,99008.59
+431,431,6,Business Operating,Active,193223.02
+2485,2485,22,Savings,Active,199595.3
+1718,1718,10,Savings,Active,62256.7
+3110,263,5,Checking,Active,131111.37
+1081,1081,19,Checking,Dormant,37846.26
+555,555,3,Checking,Active,69888.71
+145,145,24,Checking,Active,34551.21
+1823,1823,4,Checking,Active,157899.12
+3124,348,16,Checking,Active,187175.09
+197,197,24,Savings,Active,41986.22
+1678,1678,8,Checking,Active,185085.71
+791,791,8,Checking,Active,141588.14
+2776,1158,23,Merchant Settlement,Active,154051.37
+2789,451,4,Savings,Dormant,103543.85
+747,747,11,Savings,Active,59365.42
+415,415,11,Savings,Active,198266.84
+1433,1433,20,Checking,Active,65010.95
+906,906,4,Business Operating,Active,24985.16
+2203,2203,10,Checking,Active,72552.43
+3247,767,11,Checking,Active,160164.75
+2527,598,3,Business Operating,Active,6155.25
+3499,1334,9,Business Operating,Active,228254.96
+1809,1809,4,Checking,Active,154258.27
+3076,723,2,Checking,Active,137802.31
+3035,1418,7,Business Operating,Active,180049.84
+3278,1985,11,Business Operating,Active,178282.36
+3326,1833,15,Savings,Active,142002.56
+2996,824,3,Checking,Active,158174.44
+2721,2421,2,Savings,Dormant,52986.99
+1053,1053,4,Checking,Active,6076.22
+2845,989,6,Checking,Active,170511.16
+271,271,15,Checking,Active,227279.69
+140,140,14,Savings,Active,185067.15
+2009,2009,5,Checking,Active,78136.53
+3479,1995,15,Business Operating,Active,164975.65
+677,677,11,Checking,Dormant,193934.52
+2754,467,15,Checking,Active,245395.81
+3314,864,11,Savings,Active,42395.41
+2623,1624,14,Savings,Active,233554.66
+292,292,14,Checking,Active,61449.65
+1243,1243,17,Business Operating,Active,116258.56
+1755,1755,18,Merchant Settlement,Active,95689.95
+600,600,8,Savings,Frozen,30398.0
+230,230,8,Checking,Active,76404.15
+2440,2440,24,Merchant Settlement,Active,140349.48
+1408,1408,9,Checking,Active,202575.45
+1152,1152,12,Checking,Active,216473.07
+411,411,2,Checking,Active,58227.96
+204,204,18,Checking,Active,185161.6
+3168,488,12,Checking,Active,171048.76
+3070,2184,13,Checking,Active,72095.58
+603,603,13,Savings,Active,118829.74
+135,135,15,Savings,Active,211112.46
+53,53,7,Checking,Active,190760.44
+507,507,1,Checking,Active,187445.1
+1211,1211,8,Merchant Settlement,Active,778.21
+926,926,13,Checking,Active,10112.16
+2092,2092,6,Checking,Active,114093.53
+545,545,4,Business Operating,Active,29861.86
+3154,1693,15,Checking,Active,124264.51
+579,579,12,Savings,Active,160996.62
+2670,172,11,Checking,Dormant,67751.32
+1633,1633,7,Checking,Active,83994.18
+839,839,11,Checking,Active,120787.4
+2742,2353,25,Savings,Active,249403.4
+3330,1713,11,Checking,Active,69626.04
+1189,1189,6,Savings,Active,181470.16
+606,606,25,Savings,Active,110676.27
+870,870,13,Checking,Active,1879.66
+2024,2024,15,Merchant Settlement,Active,79702.55
+1707,1707,8,Checking,Active,120448.36
+692,692,11,Checking,Active,247862.6
+77,77,18,Checking,Active,27660.24
+1952,1952,25,Checking,Active,126255.81
+212,212,17,Checking,Active,41465.81
+18,18,24,Savings,Active,65717.34
+3011,511,15,Checking,Active,147678.48
+2094,2094,12,Savings,Active,43357.36
+2410,2410,18,Checking,Active,221299.39
+3316,69,9,Checking,Active,64970.32
+3169,1471,16,Checking,Active,139253.36
+595,595,21,Merchant Settlement,Active,76871.1
+403,403,16,Merchant Settlement,Active,163704.89
+1235,1235,19,Checking,Active,67272.51
+3051,1674,10,Checking,Active,2184.52
+2100,2100,5,Checking,Active,87587.71
+1584,1584,7,Business Operating,Active,115684.51
+2535,1544,14,Business Operating,Active,210636.92
+2723,859,22,Savings,Active,62559.57
+2357,2357,15,Merchant Settlement,Active,95655.57
+970,970,16,Checking,Active,16353.62
+1500,1500,25,Business Operating,Active,32341.09
+359,359,25,Savings,Active,46753.99
+193,193,4,Business Operating,Active,223967.41
+2393,2393,4,Merchant Settlement,Frozen,154313.37
+2112,2112,25,Merchant Settlement,Active,112061.41
+927,927,4,Checking,Active,149752.92
+2824,1634,23,Checking,Active,212401.77
+1164,1164,11,Merchant Settlement,Active,48252.94
+184,184,13,Savings,Active,187136.15
+1862,1862,3,Savings,Active,26927.88
+31,31,4,Checking,Active,87587.66
+1872,1872,12,Checking,Active,31738.07
+2663,1790,8,Savings,Active,214643.71
+2993,154,10,Business Operating,Active,169459.83
+316,316,11,Checking,Active,249005.56
+2657,1235,19,Savings,Active,138364.35
+1056,1056,16,Checking,Active,53679.17
+843,843,5,Business Operating,Active,228890.2
+1447,1447,23,Savings,Frozen,199481.86
+2462,2462,3,Business Operating,Active,104490.81
+2500,2500,21,Checking,Active,181228.95
+1507,1507,4,Checking,Active,168396.55
+1722,1722,3,Savings,Frozen,177228.29
+680,680,18,Savings,Active,48827.88
+464,464,2,Savings,Active,14934.36
+1048,1048,14,Savings,Active,235863.06
+1801,1801,11,Checking,Dormant,71457.84
+3151,525,12,Checking,Active,156860.98
+950,950,20,Checking,Active,37626.51
+2601,259,7,Checking,Active,168530.88
+841,841,8,Checking,Active,194170.93
+3318,279,17,Checking,Active,242590.47
+3422,592,2,Business Operating,Active,169978.66
+1045,1045,13,Checking,Active,75195.3
+34,34,25,Savings,Active,151291.3
+167,167,12,Checking,Active,207473.69
+1475,1475,16,Checking,Active,203948.7
+818,818,1,Business Operating,Active,54417.5
+1092,1092,14,Checking,Active,79139.68
+1553,1553,8,Merchant Settlement,Active,63318.2
+1601,1601,3,Business Operating,Active,1342.05
+2893,83,13,Business Operating,Frozen,36550.57
+2335,2335,17,Checking,Active,12149.42
+2612,1596,9,Checking,Active,144734.1
+3282,1866,8,Checking,Active,219921.49
+1175,1175,2,Checking,Active,42996.05
+2149,2149,4,Savings,Active,193038.03
+3460,632,17,Business Operating,Active,47504.37
+2479,2479,1,Business Operating,Active,98907.06
+1622,1622,7,Savings,Active,11156.45
+1290,1290,10,Savings,Active,177749.04
+1205,1205,22,Business Operating,Active,224397.4
+1012,1012,14,Savings,Active,602.71
+195,195,19,Checking,Active,138828.57
+1657,1657,20,Checking,Active,27456.59
+1396,1396,3,Checking,Active,109732.28
+290,290,3,Business Operating,Dormant,2349.29
+2805,317,19,Checking,Active,15133.81
+2969,1184,8,Savings,Active,153258.88
+3441,2290,6,Checking,Active,234302.55
+3108,2358,23,Checking,Active,193521.64
+2464,2464,3,Checking,Active,218752.99
+2395,2395,10,Business Operating,Active,1969.83
+433,433,21,Business Operating,Active,1005.03
+3170,257,5,Checking,Active,145606.19
+3222,718,17,Checking,Active,167616.54
+3463,814,17,Checking,Active,60805.54
+3436,483,17,Checking,Active,32236.16
+1335,1335,21,Checking,Active,229314.08
+2771,2333,24,Savings,Active,38368.43
+2856,640,10,Savings,Active,1113.89
+2513,650,21,Savings,Active,149227.81
+1323,1323,7,Savings,Active,38160.28
+882,882,5,Checking,Active,8138.7
+280,280,20,Checking,Active,217978.82
+1000,1000,16,Checking,Active,188077.02
+2861,2458,5,Checking,Active,48854.18
+1966,1966,15,Business Operating,Active,989.9
+3378,156,6,Business Operating,Active,94681.3
+1115,1115,23,Checking,Active,122857.92
+1781,1781,10,Checking,Active,237098.15
+1806,1806,2,Checking,Active,138818.67
+2448,2448,15,Checking,Active,130340.67
+1588,1588,5,Checking,Active,38069.99
+908,908,16,Savings,Active,116094.73
+3350,796,25,Savings,Active,961.0
+965,965,21,Business Operating,Active,6944.93
+1766,1766,7,Checking,Active,8927.22
+1412,1412,18,Checking,Active,54888.86
+1814,1814,2,Savings,Dormant,17247.88
+81,81,4,Savings,Active,219016.57
+743,743,25,Savings,Active,141077.84
+568,568,16,Checking,Active,143169.99
+94,94,6,Checking,Active,81519.43
+979,979,16,Checking,Active,226822.75
+2755,2448,15,Business Operating,Active,139580.64
+1757,1757,21,Checking,Active,96024.05
+1721,1721,10,Business Operating,Active,48346.48
+2017,2017,4,Business Operating,Active,70652.02
+806,806,14,Savings,Active,152523.05
+3048,2033,10,Checking,Active,134695.67
+1594,1594,22,Checking,Active,13811.4
+1296,1296,7,Savings,Active,107480.0
+3197,1236,16,Checking,Active,12717.15
+1753,1753,21,Business Operating,Active,96583.16
+299,299,9,Checking,Active,87381.29
+658,658,18,Business Operating,Active,168550.97
+1599,1599,25,Checking,Dormant,175003.57
+2974,439,15,Merchant Settlement,Active,21659.86
+1374,1374,20,Checking,Active,211945.15
+799,799,23,Checking,Active,95863.17
+1836,1836,13,Checking,Active,71995.45
+1062,1062,15,Checking,Active,96443.7
+258,258,25,Savings,Active,40880.85
+300,300,14,Merchant Settlement,Active,203763.97
+2712,298,12,Checking,Active,157921.87
+3224,513,9,Checking,Active,163773.68
+2260,2260,8,Checking,Active,142078.8
+795,795,8,Checking,Active,179274.18
+2283,2283,22,Checking,Active,174433.05
+239,239,13,Merchant Settlement,Active,80235.5
+296,296,14,Checking,Active,221716.43
+3356,360,6,Savings,Active,169219.86
+539,539,3,Checking,Active,68382.66
+416,416,1,Checking,Dormant,156727.03
+998,998,6,Checking,Dormant,94132.41
+175,175,5,Savings,Active,93831.22
+322,322,17,Checking,Active,102671.93
+444,444,16,Business Operating,Active,195241.77
+3184,171,12,Checking,Active,88987.32
+2552,262,14,Savings,Active,243316.54
+1911,1911,13,Business Operating,Active,82924.35
+1237,1237,20,Business Operating,Active,50072.08
+1750,1750,9,Checking,Active,7427.78
+103,103,1,Savings,Active,126720.94
+3273,286,6,Checking,Active,95610.19
+240,240,22,Business Operating,Active,77904.74
+706,706,25,Savings,Active,53786.97
+458,458,23,Business Operating,Active,12505.09
+2291,2291,13,Checking,Active,141176.64
+777,777,18,Checking,Active,97823.01
+3165,2105,23,Savings,Active,244968.48
+2958,1291,3,Checking,Active,189405.04
+502,502,15,Checking,Active,176022.93
+45,45,2,Business Operating,Active,15988.07
+462,462,13,Checking,Active,114134.83
+2259,2259,21,Checking,Active,81860.95
+2758,2432,19,Business Operating,Active,168917.02
+2695,1038,15,Savings,Active,31149.89
+966,966,9,Checking,Active,78418.22
+479,479,11,Checking,Frozen,234557.75
+1886,1886,5,Savings,Active,154991.14
+394,394,13,Savings,Active,104805.07
+59,59,21,Savings,Active,152925.11
+528,528,25,Checking,Active,101019.65
+3321,366,19,Checking,Active,97159.5
+1114,1114,14,Checking,Active,219952.36
+913,913,20,Checking,Active,222085.55
+2584,790,10,Checking,Active,56278.61
+1603,1603,19,Merchant Settlement,Active,123477.23
+930,930,8,Checking,Active,28666.75
+2668,685,10,Checking,Active,86477.45
+3112,2208,18,Checking,Dormant,117178.76
+3181,991,2,Business Operating,Active,77926.19
+719,719,10,Checking,Active,179849.29
+2659,2432,19,Business Operating,Active,41048.89
+645,645,24,Savings,Active,87707.95
+3309,1427,11,Savings,Active,219250.71
+2132,2132,13,Checking,Active,47071.42
+512,512,6,Checking,Active,100283.91
+1463,1463,1,Checking,Frozen,46946.4
+189,189,10,Checking,Active,43025.1
+2593,444,16,Business Operating,Active,24644.92
+3020,145,24,Savings,Frozen,60466.88
+1346,1346,4,Checking,Active,37326.77
+2156,2156,5,Checking,Dormant,18359.0
+1361,1361,23,Savings,Active,128948.67
+412,412,13,Checking,Active,16166.78
+241,241,5,Merchant Settlement,Active,179852.21
+1955,1955,8,Business Operating,Active,198855.54
+922,922,21,Savings,Active,23467.95
+872,872,10,Checking,Active,612.88
+1425,1425,1,Savings,Active,25734.51
+803,803,6,Checking,Active,242461.92
+3266,911,17,Checking,Active,222264.65
+2093,2093,6,Checking,Active,11035.61
+2180,2180,17,Checking,Active,104660.48
+858,858,21,Business Operating,Active,98238.74
+153,153,1,Merchant Settlement,Frozen,99491.32
+1272,1272,12,Checking,Active,199418.38
+1193,1193,1,Checking,Frozen,182913.84
+1054,1054,7,Business Operating,Active,220805.25
+1685,1685,25,Checking,Active,84501.94
+257,257,5,Checking,Active,167747.58
+1547,1547,8,Savings,Active,175819.12
+2642,1854,22,Merchant Settlement,Active,183942.25
+2315,2315,7,Checking,Active,165758.32
+496,496,4,Savings,Active,68949.93
+2339,2339,10,Merchant Settlement,Active,36943.44
+1585,1585,14,Checking,Active,211571.95
+2222,2222,23,Checking,Active,7334.29
+1223,1223,13,Checking,Active,130224.02
+1964,1964,18,Checking,Active,242606.25
+3138,458,23,Checking,Active,57831.71
+179,179,6,Savings,Active,245487.61
+1851,1851,10,Savings,Active,114059.64
+3394,489,12,Merchant Settlement,Active,145075.52
+2044,2044,6,Savings,Active,108416.46
+1988,1988,8,Checking,Active,23836.47
+2983,1504,6,Checking,Active,202008.25
+1026,1026,1,Merchant Settlement,Active,54741.11
+1642,1642,22,Business Operating,Active,16323.51
+1843,1843,8,Savings,Active,232494.97
+898,898,7,Checking,Active,172543.95
+1426,1426,16,Checking,Active,77704.11
+480,480,4,Checking,Active,96788.57
+15,15,16,Checking,Active,2250.42
+3055,1422,15,Savings,Active,127205.35
+174,174,1,Savings,Active,24726.83
+782,782,16,Checking,Dormant,174904.15
+332,332,1,Checking,Active,115633.37
+1018,1018,4,Savings,Active,159368.37
+2030,2030,14,Checking,Active,122679.13
+3480,896,10,Checking,Active,65174.11
+1090,1090,19,Checking,Active,63147.13
+1979,1979,19,Checking,Active,103760.19
+388,388,23,Business Operating,Active,63027.28
+2359,2359,19,Savings,Active,65418.4
+439,439,15,Checking,Active,147765.16
+1392,1392,2,Checking,Active,8318.58
+2965,519,2,Business Operating,Active,224336.94
+1512,1512,19,Checking,Active,198363.02
+1398,1398,2,Checking,Active,179582.32
+325,325,5,Checking,Active,163324.1
+928,928,3,Checking,Active,59224.3
+1951,1951,13,Merchant Settlement,Active,10276.48
+2475,2475,3,Savings,Active,22877.1
+64,64,10,Checking,Frozen,155229.52
+267,267,3,Checking,Active,115355.91
+2087,2087,20,Checking,Active,162376.56
+2097,2097,13,Savings,Active,69380.97
+158,158,7,Checking,Active,64363.0
+451,451,4,Savings,Active,235533.05
+62,62,23,Merchant Settlement,Active,219666.59
+2495,2495,10,Savings,Dormant,1705.17
+2253,2253,4,Checking,Active,175946.85
+255,255,3,Business Operating,Active,158849.28
+2382,2382,25,Checking,Active,149409.08
+2802,2222,23,Savings,Active,211066.67
+2421,2421,2,Savings,Active,49756.2
+440,440,2,Checking,Active,99661.91
+125,125,4,Business Operating,Active,12877.05
+1201,1201,5,Merchant Settlement,Active,249632.87
+1357,1357,5,Merchant Settlement,Active,240620.99
+264,264,12,Merchant Settlement,Active,106365.06
+1698,1698,4,Savings,Active,239496.67
+1071,1071,4,Savings,Active,125983.49
+1794,1794,20,Checking,Active,182830.06
+2298,2298,3,Merchant Settlement,Frozen,131059.99
+2859,69,9,Checking,Active,237309.92
+487,487,15,Checking,Active,117273.99
+1658,1658,14,Savings,Active,157331.84
+679,679,25,Checking,Active,116060.79
+2314,2314,22,Savings,Dormant,138327.55
+89,89,16,Savings,Active,13057.51
+1075,1075,10,Checking,Active,38307.21
+2994,1470,18,Savings,Active,85979.13
+1227,1227,23,Business Operating,Active,63741.9
+2835,903,19,Savings,Active,189541.62
+2517,1588,5,Savings,Active,206770.42
+1827,1827,20,Checking,Active,99341.05
+868,868,8,Business Operating,Active,236519.21
+3255,2496,4,Savings,Dormant,218779.3
+3016,46,21,Checking,Active,246387.75
+3157,1500,25,Business Operating,Active,22449.04
+3131,1065,17,Business Operating,Active,124266.04
+121,121,22,Checking,Active,132166.36
+1488,1488,15,Business Operating,Active,1619.66
+2441,2441,15,Checking,Active,135186.12
+2401,2401,13,Savings,Active,170142.16
+3202,1768,2,Checking,Active,27216.11
+2340,2340,22,Checking,Active,151623.04
+1784,1784,15,Checking,Active,117238.22
+2818,181,9,Savings,Active,138724.88
+2943,191,7,Business Operating,Active,68220.09
+284,284,17,Checking,Active,146740.93
+1068,1068,25,Checking,Active,27062.94
+275,275,17,Savings,Active,22801.81
+3384,114,12,Checking,Active,188804.85
+622,622,3,Checking,Active,249698.66
+1222,1222,9,Savings,Active,73764.11
+110,110,7,Checking,Active,215045.82
+1124,1124,13,Business Operating,Frozen,81244.55
+2447,2447,8,Business Operating,Active,183890.36
+150,150,12,Checking,Active,148026.98
+215,215,3,Checking,Active,1567.07
+552,552,15,Savings,Active,41107.41
+1331,1331,17,Checking,Active,157398.16
+2885,1511,20,Merchant Settlement,Active,235289.64
+1740,1740,25,Savings,Active,104474.23
+3069,30,20,Checking,Active,223401.82
+3044,682,5,Business Operating,Active,1150.98
+369,369,23,Checking,Frozen,91954.49
+1830,1830,25,Checking,Frozen,225831.04
+2585,1447,23,Checking,Active,167652.5
+880,880,6,Checking,Active,84472.18
+2271,2271,24,Checking,Active,14250.28
+3306,783,12,Business Operating,Active,221141.23
+3071,1289,13,Checking,Dormant,26612.63
+1407,1407,13,Merchant Settlement,Active,190157.74
+2460,2460,7,Checking,Active,144769.9
+2275,2275,16,Checking,Active,205975.62
+813,813,12,Checking,Active,158988.17
+46,46,21,Savings,Active,102076.91
+3289,1557,8,Savings,Active,199250.62
+2537,2423,15,Checking,Active,209434.34
+2823,92,1,Business Operating,Active,99739.09
+443,443,9,Checking,Active,144832.72
+2947,1389,22,Checking,Active,227212.12
+219,219,9,Checking,Active,197836.89
+1692,1692,11,Savings,Active,11376.75
+3391,1024,11,Checking,Active,78548.12
+1727,1727,24,Savings,Active,43058.04
+2551,118,13,Checking,Active,116594.01
+3021,1267,24,Business Operating,Active,35535.8
+3340,1655,21,Checking,Active,175645.76
+333,333,13,Checking,Dormant,139003.81
+252,252,3,Checking,Active,169705.81
+355,355,22,Checking,Active,110204.82
+2763,1444,9,Checking,Active,173267.07
+933,933,19,Business Operating,Active,211542.43
+2829,1383,6,Savings,Active,59608.58
+1207,1207,12,Savings,Active,116938.93
+671,671,15,Business Operating,Active,162079.9
+2731,595,21,Business Operating,Active,49649.11
+3094,1076,1,Business Operating,Active,175405.66
+1748,1748,10,Checking,Active,82211.15
+1816,1816,5,Checking,Active,21343.63
+1221,1221,15,Checking,Active,227063.07
+2639,593,13,Business Operating,Active,203109.2
+1613,1613,4,Business Operating,Active,45601.48
+1273,1273,24,Checking,Active,131954.08
+2408,2408,1,Checking,Active,209360.74
+762,762,21,Savings,Active,135421.58
+409,409,5,Checking,Dormant,159357.55
+1252,1252,2,Checking,Active,138804.91
+2531,348,16,Savings,Active,129597.17
+1570,1570,5,Checking,Active,186003.98
+1962,1962,25,Checking,Active,230572.29
+875,875,18,Checking,Active,5690.32
+1617,1617,24,Checking,Active,98404.47
+1271,1271,14,Savings,Active,127327.47
+1212,1212,7,Checking,Active,125089.43
+1,1,2,Checking,Active,1482.35
+1498,1498,21,Savings,Active,125207.32
+1445,1445,15,Business Operating,Active,210093.71
+3367,1335,21,Checking,Active,234604.85
+574,574,5,Business Operating,Active,108286.9
+1432,1432,4,Checking,Active,229272.18
+2956,2306,16,Checking,Active,1779.36
+1787,1787,4,Merchant Settlement,Active,166202.13
+248,248,23,Savings,Active,108720.63
+424,424,21,Business Operating,Active,212734.51
+1555,1555,17,Savings,Active,148193.22
+722,722,11,Checking,Active,225272.62
+2099,2099,2,Checking,Active,181331.32
+1023,1023,7,Checking,Active,39676.14
+808,808,18,Checking,Active,233787.77
+176,176,12,Savings,Active,140241.26
+279,279,17,Checking,Active,73548.38
+2621,1047,19,Checking,Dormant,98278.06
+2770,2399,3,Checking,Active,65231.07
+1085,1085,13,Checking,Active,6866.21
+1557,1557,8,Savings,Active,112203.16
+2230,2230,7,Business Operating,Active,86325.89
+417,417,11,Checking,Active,206008.34
+2284,2284,5,Checking,Active,201813.78
+218,218,25,Checking,Active,66478.38
+1537,1537,14,Savings,Active,22320.69
+2685,2374,9,Savings,Active,88987.95
+2954,2382,25,Merchant Settlement,Active,178357.23
+2261,2261,25,Business Operating,Active,53046.69
+3352,1252,2,Checking,Active,202273.72
+3405,1758,14,Checking,Active,36837.25
+713,713,15,Checking,Active,238132.74
+450,450,2,Checking,Active,124129.61
+3493,796,25,Savings,Active,625.91
+1466,1466,17,Checking,Active,112590.29
+786,786,7,Checking,Active,209487.9
+434,434,2,Checking,Active,204473.19
+953,953,1,Merchant Settlement,Frozen,164222.92
+372,372,8,Business Operating,Active,241933.94
+2879,498,17,Savings,Dormant,105944.2
+2104,2104,5,Business Operating,Active,54873.46
+1638,1638,17,Savings,Active,154552.65
+597,597,11,Checking,Active,205759.8
+1813,1813,11,Checking,Active,13284.65
+2273,2273,21,Savings,Active,71749.91
+2078,2078,15,Checking,Active,6379.08
+1262,1262,4,Savings,Active,155577.72
+1150,1150,13,Savings,Active,56737.66
+247,247,24,Checking,Active,184512.07
+506,506,19,Savings,Active,216312.76
+2846,2438,17,Savings,Active,148859.99
+1785,1785,10,Checking,Active,195922.24
+2565,726,25,Savings,Active,144761.68
+3023,1729,22,Business Operating,Active,145500.07
+1840,1840,3,Checking,Active,157741.2
+2795,502,15,Savings,Active,229550.14
+565,565,24,Checking,Active,103322.54
+2184,2184,13,Checking,Active,26784.46
+1895,1895,19,Checking,Active,35109.71
+1042,1042,21,Checking,Active,177196.26
+1462,1462,22,Savings,Active,245061.36
+1765,1765,13,Business Operating,Active,61818.53
+2914,1815,18,Checking,Active,227236.15
+1415,1415,17,Savings,Active,195556.76
+2690,211,24,Savings,Active,132499.34
+486,486,16,Checking,Active,43413.59
+1984,1984,18,Checking,Active,143140.3
+3483,768,6,Business Operating,Active,55413.05
+259,259,7,Savings,Active,26797.14
+1796,1796,14,Checking,Active,98235.27
+1704,1704,6,Checking,Dormant,106605.29
+986,986,23,Checking,Active,17577.68
+2935,2054,3,Business Operating,Active,184459.01
+2534,1582,10,Savings,Active,58697.02
+643,643,13,Savings,Active,203132.7
+1887,1887,7,Checking,Active,118572.55
+863,863,5,Checking,Active,99084.75
+3410,1568,20,Checking,Active,180281.19
+1363,1363,2,Business Operating,Active,2483.98
+2371,2371,10,Checking,Active,78374.33
+1780,1780,22,Checking,Active,166572.58
+1538,1538,9,Checking,Active,244173.44
+3345,632,17,Checking,Dormant,88850.05
+297,297,4,Checking,Active,8303.48
+3056,1168,16,Business Operating,Active,66808.03
+508,508,12,Savings,Active,246444.54
+8,8,17,Merchant Settlement,Active,232242.51
+1916,1916,24,Savings,Active,201831.29
+2692,859,22,Checking,Active,65032.48
+3414,1112,15,Business Operating,Active,128687.3
+2416,2416,2,Savings,Active,1527.4
+1386,1386,7,Savings,Active,11962.73
+1831,1831,16,Savings,Active,155509.15
+3374,122,11,Business Operating,Active,209882.62
+1362,1362,17,Savings,Active,205402.32
+1111,1111,19,Savings,Active,114810.72
+1065,1065,17,Business Operating,Active,210194.46
+97,97,7,Savings,Active,161976.31
+894,894,17,Checking,Active,209536.52
+737,737,13,Checking,Active,691.34
+938,938,1,Checking,Active,36691.41
+1736,1736,13,Business Operating,Active,202340.91
+26,26,16,Checking,Active,155210.68
+2239,2239,3,Checking,Active,21038.22
+830,830,9,Savings,Dormant,37563.46
+2381,2381,17,Checking,Active,37881.01
+1043,1043,8,Checking,Active,133759.4
+3494,706,25,Checking,Active,24179.63
+2177,2177,5,Checking,Active,249401.52
+1747,1747,20,Checking,Active,135858.69
+68,68,9,Checking,Dormant,86676.06
+2413,2413,5,Checking,Frozen,97979.22
+819,819,15,Checking,Active,150878.47
+1627,1627,5,Checking,Active,48832.23
+3296,2338,8,Savings,Active,42867.76
+1019,1019,25,Business Operating,Active,25852.98
+32,32,19,Business Operating,Active,66119.78
+3488,1541,23,Checking,Active,137087.46
+2852,1384,21,Merchant Settlement,Active,6683.91
+611,611,9,Checking,Frozen,183316.5
+1973,1973,9,Checking,Active,61127.95
+3244,659,6,Checking,Active,105022.48
+344,344,16,Checking,Active,82204.9
+2133,2133,1,Merchant Settlement,Active,212069.72
+1917,1917,24,Checking,Active,58968.85
+2867,299,9,Checking,Active,108925.29
+2872,2038,1,Checking,Active,84762.13
+3047,2497,17,Checking,Active,2396.81
+3196,1877,4,Checking,Active,44288.1
+810,810,5,Checking,Active,124471.95
+2516,436,12,Savings,Active,2330.21
+2828,1361,23,Checking,Active,148652.77
+2390,2390,2,Savings,Active,1219.38
+3283,1513,1,Savings,Active,772.95
+577,577,4,Checking,Active,153947.43
+3148,786,7,Checking,Active,48528.22
+2196,2196,3,Business Operating,Dormant,247157.33
+3305,657,7,Business Operating,Active,131228.55
+2219,2219,13,Checking,Dormant,73749.18
+529,529,11,Checking,Active,170332.36
+177,177,18,Checking,Active,230810.58
+1413,1413,14,Checking,Active,149366.56
+423,423,10,Checking,Active,10924.16
+1179,1179,21,Checking,Active,127121.9
+1573,1573,6,Business Operating,Active,5443.77
+3312,2056,7,Business Operating,Active,234898.23
+3285,1250,17,Savings,Active,118297.57
+817,817,12,Checking,Active,65577.55
+2806,900,3,Checking,Active,42526.98
+289,289,25,Checking,Active,156793.71
+2972,125,4,Checking,Active,56444.68
+2326,2326,20,Savings,Active,117383.58
+2470,2470,17,Savings,Active,108315.83
+1321,1321,16,Checking,Active,138663.65
+178,178,15,Checking,Active,242162.25
+760,760,4,Checking,Active,119627.17
+1058,1058,2,Checking,Active,171391.99
+2555,513,9,Savings,Active,78085.02
+2336,2336,20,Savings,Active,208616.59
+371,371,7,Checking,Active,12640.11
+1420,1420,22,Savings,Active,152745.15
+599,599,3,Business Operating,Active,80241.79
+2128,2128,13,Checking,Active,47158.64
+730,730,18,Business Operating,Active,213115.93
+3039,1617,24,Business Operating,Active,211010.56
+3360,1701,9,Checking,Active,185895.31
+1172,1172,14,Savings,Active,211595.37
+1540,1540,13,Checking,Active,193251.17
+2707,637,12,Business Operating,Active,160571.84
+142,142,21,Checking,Active,226329.59
+1812,1812,15,Savings,Active,124270.0
+666,666,9,Checking,Active,212495.46
+2858,1610,22,Checking,Active,174252.81
+2060,2060,4,Checking,Active,156276.06
+655,655,22,Checking,Active,81166.88
+472,472,20,Checking,Active,105555.4
+1028,1028,1,Business Operating,Active,53035.02
+1789,1789,6,Checking,Dormant,186330.53
+2989,1359,25,Checking,Active,6375.42
+753,753,17,Checking,Active,87040.09
+2602,996,14,Merchant Settlement,Active,136471.61
+2949,1483,23,Checking,Active,81860.44
+1118,1118,14,Business Operating,Active,86125.68
+196,196,3,Savings,Active,113075.77
+533,533,21,Savings,Active,560.12
+3180,1200,17,Savings,Active,226000.58
+2145,2145,14,Checking,Active,127295.82
+2747,622,3,Savings,Dormant,108451.0
+2116,2116,14,Business Operating,Active,20916.49
+1024,1024,11,Business Operating,Active,66272.13
+556,556,21,Checking,Active,5293.08
+2320,2320,10,Checking,Active,55032.62
+2921,2115,17,Checking,Active,97496.36
+2251,2251,19,Checking,Active,29459.8
+3128,1222,9,Savings,Active,174507.05
+745,745,9,Savings,Active,69519.5
+632,632,17,Business Operating,Active,118085.99
+1558,1558,10,Savings,Active,128024.69
+2214,2214,14,Savings,Active,217834.97
+163,163,24,Business Operating,Active,224939.33
+1002,1002,1,Savings,Active,163142.75
+1719,1719,19,Savings,Active,118160.45
+1004,1004,10,Business Operating,Active,127291.5
+1234,1234,6,Merchant Settlement,Active,164880.06
+1030,1030,4,Business Operating,Active,116695.75
+548,548,10,Savings,Active,198222.47
+2454,2454,22,Merchant Settlement,Active,34091.98
+2890,1921,24,Savings,Active,20118.79
+3311,921,15,Business Operating,Active,32053.25
+569,569,12,Business Operating,Active,53562.6
+2160,2160,4,Checking,Active,228649.21
+3385,902,2,Business Operating,Active,91406.36
+941,941,10,Savings,Active,41810.74
+2280,2280,14,Checking,Active,232264.72
+612,612,15,Savings,Active,175201.47
+1870,1870,3,Merchant Settlement,Active,219165.99
+3211,666,9,Savings,Active,131001.21
+1612,1612,19,Checking,Active,97477.63
+2752,468,24,Checking,Active,248244.59
+757,757,4,Business Operating,Active,30925.7
+2633,2056,7,Merchant Settlement,Active,100621.75
+582,582,23,Savings,Active,2017.36
+1942,1942,21,Business Operating,Dormant,240992.52
+1654,1654,2,Checking,Active,144458.65
+977,977,2,Savings,Frozen,198983.08
+74,74,22,Checking,Active,185706.52
+49,49,16,Business Operating,Active,246343.96
+3232,259,7,Checking,Active,203840.95
+3339,958,5,Checking,Active,25724.95
+3261,1569,13,Savings,Active,164206.3
+3123,1733,18,Checking,Active,46177.16
+1950,1950,17,Savings,Active,246746.58
+2938,1951,13,Merchant Settlement,Active,44598.05
+1165,1165,25,Checking,Active,164509.31
+2686,2262,16,Checking,Active,239995.87
+1996,1996,21,Savings,Active,166045.43
+2324,2324,16,Savings,Active,141772.52
+1481,1481,3,Business Operating,Active,196445.94
+1495,1495,21,Savings,Active,115289.86
+1007,1007,4,Savings,Active,26370.67
+573,573,5,Business Operating,Active,219265.43
+2000,2000,10,Savings,Active,183724.31
+2803,651,12,Checking,Active,75389.87
+1117,1117,22,Business Operating,Active,75722.31
+1033,1033,12,Savings,Active,68622.6
+2141,2141,6,Merchant Settlement,Active,242387.54
+2234,2234,3,Checking,Active,5696.44
+949,949,16,Savings,Dormant,2244.15
+2459,2459,6,Checking,Active,49645.37
+1733,1733,18,Checking,Active,165009.97
+3395,1715,3,Savings,Active,33209.8
+3331,484,5,Savings,Active,153363.58
+2679,1646,17,Business Operating,Active,175849.95
+3036,647,11,Merchant Settlement,Active,82221.24
+3231,2492,19,Business Operating,Active,60695.99
+260,260,17,Business Operating,Active,42597.99
+3433,41,11,Checking,Active,214957.19
+1743,1743,4,Checking,Active,62964.97
+3160,2291,13,Savings,Active,207983.14
+2528,727,22,Business Operating,Active,157002.41
+1469,1469,22,Checking,Active,73735.4
+765,765,10,Checking,Active,110361.23
+2793,226,19,Checking,Active,100797.27
+1879,1879,15,Business Operating,Active,212287.66
+2693,963,7,Savings,Active,185948.63
+3179,1598,24,Checking,Active,226546.41
+1310,1310,6,Checking,Active,160992.27
+2346,2346,24,Checking,Dormant,234712.4
+812,812,6,Business Operating,Active,79557.49
+1038,1038,15,Savings,Active,186037.45
+2853,166,10,Merchant Settlement,Active,207537.44
+1133,1133,4,Checking,Active,118434.42
+2759,109,23,Business Operating,Active,87354.06
+1660,1660,22,Savings,Active,215130.19
+2085,2085,7,Checking,Active,49155.11
+2998,1741,22,Savings,Active,96902.5
+1453,1453,5,Checking,Active,114665.6
+2098,2098,23,Checking,Active,145846.43
+2258,2258,17,Checking,Active,87595.94
+2666,1153,16,Checking,Frozen,97795.16
+3452,2066,2,Checking,Active,9979.94
+109,109,23,Business Operating,Active,85636.21
+2634,1132,20,Business Operating,Active,8383.41
+2554,407,24,Savings,Frozen,95806.7
+2811,1592,22,Business Operating,Active,11051.12
+319,319,24,Checking,Active,188499.56
+60,60,2,Savings,Active,81362.99
+811,811,9,Savings,Active,73247.48
+1614,1614,23,Savings,Active,12616.95
+1069,1069,10,Checking,Dormant,108808.22
+1232,1232,23,Checking,Active,202269.78
+3413,656,8,Checking,Active,156013.81
+2439,2439,13,Checking,Active,192861.66
+766,766,24,Savings,Active,232375.45
+848,848,20,Savings,Active,94342.82
+1515,1515,11,Savings,Active,122849.52
+2422,2422,13,Checking,Active,146412.36
+3482,1584,7,Business Operating,Dormant,150994.66
+3085,1767,4,Checking,Active,116788.9
+728,728,3,Savings,Active,41733.58
+865,865,11,Savings,Active,248846.66
+3225,418,17,Business Operating,Active,33138.87
+221,221,18,Checking,Dormant,137969.09
+2543,167,12,Savings,Active,90045.17
+583,583,25,Savings,Active,73789.32
+3101,975,3,Checking,Active,37603.89
+1533,1533,10,Checking,Active,7015.59
+1162,1162,8,Checking,Active,187295.65
+57,57,12,Savings,Active,208357.77
+188,188,24,Business Operating,Active,208266.9
+2070,2070,18,Checking,Active,201260.17
+2012,2012,22,Savings,Active,225972.29
+2367,2367,4,Business Operating,Dormant,219660.59
+3090,2105,23,Savings,Active,223551.73
+469,469,3,Business Operating,Active,158320.05
+1345,1345,15,Checking,Active,214911.7
+2907,162,1,Savings,Active,21009.63
+2186,2186,1,Savings,Active,107411.59
+227,227,6,Business Operating,Active,194106.23
+536,536,19,Business Operating,Active,189849.99
+2127,2127,9,Checking,Active,22398.8
+1954,1954,7,Savings,Active,227200.38
+1160,1160,14,Checking,Active,62486.74
+1554,1554,19,Merchant Settlement,Active,203503.24
+2458,2458,5,Checking,Active,39698.45
+2926,209,11,Checking,Active,72627.69
+1035,1035,16,Business Operating,Active,166120.18
+2667,1232,23,Savings,Active,183110.56
+3238,108,14,Business Operating,Active,53886.47
+70,70,25,Savings,Frozen,1104.17
+735,735,10,Checking,Active,10101.59
+1611,1611,6,Checking,Active,221770.14
+3178,2259,21,Checking,Active,247994.31
+3065,190,22,Savings,Active,109181.7
+377,377,4,Business Operating,Active,209290.56
+437,437,14,Savings,Active,219056.45
+2356,2356,24,Checking,Dormant,22052.13
+2035,2035,17,Checking,Active,203200.64
+1581,1581,14,Savings,Active,63489.55
+209,209,11,Checking,Active,165108.94
+2877,921,15,Merchant Settlement,Active,50077.35
+566,566,12,Savings,Active,210249.46
+314,314,3,Checking,Active,207243.14
+602,602,16,Savings,Active,127824.07
+234,234,22,Checking,Active,182496.13
+1653,1653,15,Business Operating,Active,118243.82
+2834,2422,13,Savings,Active,120958.64
+3380,2138,2,Checking,Active,180242.63
+13,13,23,Checking,Active,877.03
+112,112,5,Checking,Active,92749.6
+2269,2269,16,Checking,Active,162291.34
+1898,1898,8,Checking,Active,75962.2
+1579,1579,20,Checking,Active,59592.68
+2426,2426,18,Savings,Active,239334.1
+3496,2054,3,Business Operating,Active,220407.73
+1458,1458,3,Checking,Active,139018.31
+473,473,8,Checking,Active,53883.17
+2038,2038,1,Checking,Dormant,104043.33
+832,832,4,Checking,Active,32273.68
+1993,1993,1,Merchant Settlement,Active,79073.55
+1105,1105,9,Checking,Active,106726.44
+3174,347,7,Savings,Active,156330.99
+1427,1427,11,Checking,Active,195528.57
+1546,1546,4,Checking,Active,11593.79
+1504,1504,6,Savings,Active,188892.63
+2530,264,12,Business Operating,Active,245644.72
+1610,1610,22,Checking,Active,85802.65
+656,656,8,Savings,Dormant,18328.88
+1609,1609,24,Checking,Active,1971.46
+362,362,24,Savings,Active,104150.94
+136,136,23,Savings,Active,224419.76
+2431,2431,3,Checking,Active,248308.61
+3083,1574,3,Checking,Active,67389.27
+1147,1147,10,Checking,Active,235820.31
+3379,195,19,Savings,Active,192188.81
+367,367,13,Merchant Settlement,Active,595.58
+2172,2172,8,Checking,Active,207163.56
+2580,958,5,Savings,Active,142007.03
+30,30,20,Checking,Active,107193.72
+2913,1608,8,Checking,Active,237542.84
+23,23,17,Savings,Dormant,174001.7
+3259,934,10,Savings,Active,46882.6
+3447,1137,18,Checking,Active,147343.23
+1076,1076,1,Merchant Settlement,Active,165118.58
+2756,182,6,Checking,Active,12609.24
+696,696,9,Checking,Active,115126.71
+3453,587,10,Savings,Active,41915.65
+701,701,10,Savings,Active,129568.36
+421,421,16,Checking,Dormant,210099.33
+683,683,16,Checking,Active,238071.19
+1905,1905,2,Merchant Settlement,Active,56301.75
+461,461,18,Checking,Active,103766.99
+44,44,11,Checking,Active,126171.12
+88,88,17,Savings,Active,121105.94
+1703,1703,3,Savings,Active,10200.12
+1399,1399,25,Business Operating,Active,242494.76
+3426,1240,23,Business Operating,Active,35726.02
+562,562,7,Savings,Active,86468.31
+283,283,6,Savings,Active,175378.18
+3421,979,16,Checking,Active,123591.78
+3189,1390,6,Savings,Active,153370.44
+1767,1767,4,Checking,Active,128608.53
+3322,1487,20,Checking,Active,215194.93
+1443,1443,3,Checking,Active,128225.35
+466,466,13,Checking,Active,42279.23
+1197,1197,18,Checking,Active,90817.85
+1583,1583,11,Business Operating,Dormant,223525.75
+860,860,13,Merchant Settlement,Active,182662.45
+534,534,23,Checking,Active,228263.88
+2851,475,25,Checking,Active,35659.97
+2857,2393,4,Merchant Settlement,Active,6559.13
+2158,2158,4,Checking,Active,603.45
+1850,1850,23,Checking,Active,50493.65
+3462,2167,1,Savings,Active,190219.46
+2906,2344,9,Checking,Active,148253.89
+1668,1668,14,Checking,Active,71593.8
+2476,2476,8,Checking,Frozen,79313.73
+1136,1136,8,Savings,Active,21509.41
+3449,1611,6,Savings,Active,151018.85
+2471,2471,9,Checking,Active,205367.27
+3025,2394,1,Checking,Active,42563.94
+1352,1352,14,Checking,Frozen,238434.79
+904,904,6,Merchant Settlement,Frozen,111349.52
+638,638,24,Checking,Active,47311.46
+1457,1457,4,Checking,Active,163738.28
+1986,1986,10,Checking,Active,1495.22
+3461,217,17,Checking,Active,233996.45
+3388,1748,10,Savings,Active,5727.24
+2567,2082,14,Savings,Active,233686.99
+3365,1309,25,Savings,Active,187356.23
+1079,1079,21,Checking,Active,82209.28
+2489,2489,14,Savings,Active,93208.2
+1821,1821,13,Checking,Active,174224.91
+222,222,15,Savings,Active,88927.42
+544,544,13,Checking,Active,70987.15
+2182,2182,4,Business Operating,Active,52039.08
+3471,279,17,Checking,Active,235772.89
+888,888,20,Business Operating,Active,150973.39
+2510,2216,19,Checking,Active,107300.24
+686,686,8,Checking,Active,139474.22
+2680,1346,4,Checking,Active,247757.08
+991,991,2,Business Operating,Active,208528.44
+2171,2171,5,Checking,Active,169272.84
+1428,1428,19,Savings,Active,124434.5
+2501,914,5,Checking,Frozen,9773.19
+790,790,10,Savings,Active,167306.26
+3088,1430,7,Checking,Active,158229.67
+1109,1109,14,Checking,Active,228520.13
+2300,2300,13,Savings,Active,205371.12
+2139,2139,2,Checking,Active,11213.44
+2779,1249,8,Checking,Active,1742.25
+3295,866,22,Business Operating,Active,96306.3
+1074,1074,9,Checking,Active,113981.49
+2574,1520,7,Merchant Settlement,Active,144290.24
+1730,1730,16,Checking,Active,12776.09
+273,273,12,Savings,Active,8890.35
+3377,2082,14,Savings,Active,59200.84
+522,522,20,Checking,Active,32115.99
+523,523,10,Checking,Active,85630.33
+2064,2064,21,Checking,Active,67743.74
+1489,1489,8,Savings,Active,115271.19
+3324,416,1,Savings,Active,185440.4
+2487,2487,18,Savings,Active,177284.08
+1229,1229,11,Savings,Active,151572.1
+351,351,3,Checking,Frozen,194739.69
+1256,1256,14,Savings,Active,47726.51
+1511,1511,20,Business Operating,Active,74279.13
+1567,1567,24,Checking,Active,189406.42
+2737,513,9,Savings,Active,248043.0
+1478,1478,5,Checking,Active,204200.65
+2703,2105,23,Savings,Active,83144.14
+1174,1174,4,Savings,Dormant,75074.32
+652,652,25,Savings,Active,196236.11
+2910,2048,3,Business Operating,Active,224725.22
+2664,838,24,Checking,Frozen,5509.77
+3286,121,22,Checking,Active,13554.31
+3022,1129,1,Savings,Active,246550.93
+3245,383,22,Checking,Active,119226.36
+2423,2423,15,Checking,Active,33755.04
+2250,2250,12,Savings,Active,185590.94
+2074,2074,23,Savings,Active,242969.97
+1863,1863,4,Checking,Active,152789.74
+169,169,16,Savings,Active,17573.46
+2917,1814,2,Checking,Active,41677.51
+1749,1749,2,Merchant Settlement,Active,61232.96
+3249,985,16,Checking,Active,227830.43
+1129,1129,1,Checking,Active,157307.41
+804,804,3,Savings,Active,12494.87
+2863,122,11,Merchant Settlement,Active,105204.25
+963,963,7,Checking,Active,177014.82
+946,946,9,Checking,Active,176342.92
+463,463,3,Savings,Active,59212.22
+1826,1826,17,Checking,Active,63684.76
+2217,2217,11,Savings,Active,172405.57
+1980,1980,6,Checking,Active,59606.11
+2380,2380,15,Checking,Active,217261.13
+1106,1106,8,Savings,Active,58469.68
+3454,1149,25,Checking,Active,45060.97
+1778,1778,10,Checking,Active,33887.29

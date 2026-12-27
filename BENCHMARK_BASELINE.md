@@ -49,7 +49,14 @@ Evaluated on `output_sample/en/aml_sar_alerts.parquet` (14,000 alerts; 70/30 str
 
 | Feature Scope | Columns Used | Test ROC-AUC | PR-AUC (AP) | Precision@100 |
 | :--- | :--- | :---: | :---: | :---: |
-| **Single-Table Only** (`aml_sar_alerts`) | `typology_code`, `severity`, `analyst_disposition` | **0.7102** | **0.1240** | **0.17** |
-| **Temporal Cross-Table Join** (`alerts + device_sessions + transactions` ±2h) | Adds `risky_sess_2h`, `uniq_dev_2h`, `tx_cnt_win`, `log1p(max_amt_win)` | **0.9824** | **0.6007** | **0.61** |
+| **Single-Table Only** (`aml_sar_alerts`) | `typology_code`, `severity`, `analyst_disposition` | **0.7698** | **0.1576** | **0.23** |
+| **Temporal Cross-Table Join** (`alerts + device_sessions + transactions` ±2h) | Adds `risky_sess_2h`, `uniq_dev_2h`, `tx_cnt_win`, `log1p(max_amt_win)` | **0.9894** | **0.7168** | **0.73** |
+
+## 3. Automated Single-Feature Zero-Leakage Audit
+Verified by `verify_aml_dataset.py` across all 5 locale editions (`0` violations):
+* `int(device_fingerprint[3:], 16)` single-feature ROC-AUC: **`0.5207`** (salted 32-bit hash)
+* `device_sessions.customer_id` ROC-AUC: **`0.5597`**
+* `aml_sar_alerts.customer_id` ROC-AUC: **`0.5654`** (`customer_id == accounts.customer_id` strictly enforced)
+* `aml_sar_alerts.account_id` ROC-AUC: **`0.6034`**
 
 > **Why naive `(account_id)` correlation plateaus near `~0.60` PR-AUC:** Stage-2 SAR alerts fire on the mule intermediary account (`ring_mule1`), while device-sharing bursts originate on the primary account (`ring_acct`), rewarding multi-hop **GNN** ("Graph Neural Network") and `device_fingerprint` graph models.

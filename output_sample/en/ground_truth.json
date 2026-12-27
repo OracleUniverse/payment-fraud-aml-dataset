@@ -11,9 +11,9 @@
     "total": 100025
   },
   "fraud_ring_counts": {
-    "device_sessions": 840,
+    "device_sessions": 1120,
     "wire_card_transactions": 840,
     "aml_sar_alerts": 560
   },
-  "total_tx_amount_usd": 269913821.4
+  "total_tx_amount_usd": 222258909.51
 }
