@@ -1,0 +1,19 @@
+{
+  "mode": "sample",
+  "locale": "en",
+  "row_counts": {
+    "financial_institutions": 25,
+    "customers_kyc": 2500,
+    "accounts": 3500,
+    "device_sessions": 35000,
+    "wire_card_transactions": 45000,
+    "aml_sar_alerts": 14000,
+    "total": 100025
+  },
+  "fraud_ring_counts": {
+    "device_sessions": 840,
+    "wire_card_transactions": 840,
+    "aml_sar_alerts": 560
+  },
+  "total_tx_amount_usd": 269913821.4
+}

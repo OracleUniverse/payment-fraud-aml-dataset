@@ -1,0 +1,19 @@
+COMMERCIAL & EVALUATION DATASET LICENSE
+
+Product: Synthetic Payment Fraud, AML & Mule-Ring Twin (25M Rows + Agentic Evals)
+Author / Licensor: Mohammad Taisir (oracleapix@gmail.com | +962777437216)
+
+1. FREE SAMPLE EDITION (100K Rows + 50-Task Eval JSONL)
+   Licensed under Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) for evaluation,
+   academic research, and non-commercial benchmarking.
+
+2. FULL COMMERCIAL EDITION (25,000,200 Rows + 1,000-Task Agentic Eval Suite)
+   Upon purchase via Polar.sh, Licensor grants Buyer a non-exclusive, worldwide, perpetual
+   license to use, store, query, and train commercial AI/ML/GNN/LLM models on the Dataset
+   within Buyer's organization. Redistribution or resale of the raw dataset files as a standalone
+   competing product is prohibited.
+
+3. 100% SYNTHETIC / ZERO PII & NO WARRANTY
+   All records, BICs, KYC profiles, device fingerprints, and RFC-1918/RFC-5737 IPs are 100%
+   algorithmically synthesized. Provided "AS IS" without warranty of any kind. SHA-256 checksum
+   replacement guaranteed for 7 days from purchase.

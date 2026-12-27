@@ -1,0 +1,26 @@
+institution_id,region_code,locale_code,institution_name,tier,swift_synth_bic
+1,US-NY,en_US,Atlantic Clearing Bank — New York #1,2,SYNTHBIC0001
+2,US-CA,en_US,Pacific Trust & Treasury — San Francisco #1,3,SYNTHBIC0002
+3,US-IL,en_US,Midwest Commercial Reserve — Chicago #1,2,SYNTHBIC0003
+4,UK-LON,en_GB,Thames Merchant Bank — London #1,2,SYNTHBIC0004
+5,UK-MAN,en_GB,Northern Clearing House — Manchester #1,3,SYNTHBIC0005
+6,AP-SYD,en_AU,Southern Cross Payments — Sydney #1,3,SYNTHBIC0006
+7,CA-TOR,en_CA,Great Lakes Financial — Toronto #1,3,SYNTHBIC0007
+8,SG-SIN,en_SG,Straits Settlement Bank — Singapore #1,3,SYNTHBIC0008
+9,US-NY,en_US,Atlantic Clearing Bank — New York #2,2,SYNTHBIC0009
+10,US-CA,en_US,Pacific Trust & Treasury — San Francisco #2,2,SYNTHBIC0010
+11,US-IL,en_US,Midwest Commercial Reserve — Chicago #2,3,SYNTHBIC0011
+12,UK-LON,en_GB,Thames Merchant Bank — London #2,3,SYNTHBIC0012
+13,UK-MAN,en_GB,Northern Clearing House — Manchester #2,3,SYNTHBIC0013
+14,AP-SYD,en_AU,Southern Cross Payments — Sydney #2,1,SYNTHBIC0014
+15,CA-TOR,en_CA,Great Lakes Financial — Toronto #2,2,SYNTHBIC0015
+16,SG-SIN,en_SG,Straits Settlement Bank — Singapore #2,1,SYNTHBIC0016
+17,US-NY,en_US,Atlantic Clearing Bank — New York #3,2,SYNTHBIC0017
+18,US-CA,en_US,Pacific Trust & Treasury — San Francisco #3,2,SYNTHBIC0018
+19,US-IL,en_US,Midwest Commercial Reserve — Chicago #3,1,SYNTHBIC0019
+20,UK-LON,en_GB,Thames Merchant Bank — London #3,1,SYNTHBIC0020
+21,UK-MAN,en_GB,Northern Clearing House — Manchester #3,1,SYNTHBIC0021
+22,AP-SYD,en_AU,Southern Cross Payments — Sydney #3,3,SYNTHBIC0022
+23,CA-TOR,en_CA,Great Lakes Financial — Toronto #3,3,SYNTHBIC0023
+24,SG-SIN,en_SG,Straits Settlement Bank — Singapore #3,3,SYNTHBIC0024
+25,US-NY,en_US,Atlantic Clearing Bank — New York #4,1,SYNTHBIC0025
