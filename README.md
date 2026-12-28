@@ -1,8 +1,8 @@
 # Payment Fraud, AML & Mule-Ring Twin + Agentic Evals (6 Tables)
 
-> **Free 100K Sample** (`100,025` rows, 5 languages + 50-task Agentic Eval JSONL) is free to download below.  
-> **Need Full 25,000,200-Row Scale (365-Day Graph/GNN + Commercial License + Instant Receipt)?**  
-> [English 25M Pack ($49)](https://buy.polar.sh/polar_cl_o8IpO40yE7lmWXcnHZNlcQYeSztcHBWCwJRJQ4OvdCF) · [All-5 Languages Bundle ~125M Rows ($99)](https://buy.polar.sh/polar_cl_USPCLK1KFcp0ah8Kw7C7gW78kb5OYQJm0eXTC4Fr88B) · [Commercial + 1K Agentic Eval ($149)](https://buy.polar.sh/polar_cl_tqotNJoPq0Q9W9dxmzFiPZ6Q0oxMF4U92PMo20Nm2QY)
+> **Free 100K Sample** (`100,025` rows, 5 languages + 50-task Agentic Eval) is free below.  
+> **Full 365-Day Commercial Pack (`25,000,200` rows + Commercial License + Instant Business Receipt):**  
+> **[Get Full Pack on Polar.sh — Select Edition ($49 English/Locale · $59 1K Eval · $99 All-5 Bundle · $149 Commercial + 1K Eval)](https://buy.polar.sh/polar_cl_HxRYqqv9gCfQjfSvSKJ61eJgzDWvSNX48nSjT0N0OkW)**
 
 **100% Synthetic / Zero Real PII or PCI / GDPR & AML Safe**
 
@@ -31,16 +31,8 @@ This dataset models an end-to-end **Payment Fraud, Anti-Money Laundering (AML), 
 | **Commercial + Agentic Eval (`full + 1K`)** | **25,000,200 rows + 1,000 Eval Tasks** | Parquet (ZSTD) + `agentic_eval_full_1000.jsonl` | **Polar.sh ($149 / $59)** — links below |
 
 ### Full Commercial Pack — Instant Download (Polar.sh)
-* **All-5 Languages Bundle (~125M total rows, $99):** https://buy.polar.sh/polar_cl_USPCLK1KFcp0ah8Kw7C7gW78kb5OYQJm0eXTC4Fr88B
-* **English (`en`, 25M rows, $49):** https://buy.polar.sh/polar_cl_o8IpO40yE7lmWXcnHZNlcQYeSztcHBWCwJRJQ4OvdCF
-* **Arabic (`ar` MENA/GCC, 25M rows, $49):** https://buy.polar.sh/polar_cl_J9AG3cMcqC2xNDC2y6i7yi99GW3pqnLYlVnyj3CmN9z
-* **German (`de` DACH, 25M rows, $49):** https://buy.polar.sh/polar_cl_QrKTBQWbLWADzbGLIa5ZbZGwaHbGjbTqRtTJR2ClYyK
-* **Spanish (`es`, 25M rows, $49):** https://buy.polar.sh/polar_cl_z64dP7tR5aX5tl5Lhs2kDM05ZjLchAG2hZSj30zggQS
-* **Multi UTF-8 (`multi`, 25M rows, $49):** https://buy.polar.sh/polar_cl_w98bcgn2OiDldkQRTydiWa25RQmAAHGbAy1y43ZJa4x
+* **Select Your Edition on Polar.sh (Single Checkout — Switchable `$49` / `$99` / `$149`):** https://buy.polar.sh/polar_cl_HxRYqqv9gCfQjfSvSKJ61eJgzDWvSNX48nSjT0N0OkW
 
-### Commercial Startup + Agentic Text-to-SQL & Guardrail Eval Packs (Polar.sh)
-* **Commercial + Agentic Eval Pack (25M English + 1,000 Verified JSONL Tasks, $149):** https://buy.polar.sh/polar_cl_tqotNJoPq0Q9W9dxmzFiPZ6Q0oxMF4U92PMo20Nm2QY
-* **Agentic Eval Suite Only (1,000 Verified AML Tasks, $59):** https://buy.polar.sh/polar_cl_DFXo46goFYQNAvOuUWp3Fu16wqImwtp2uwKd308frCf
 
 ---
 
