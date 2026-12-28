@@ -7,7 +7,7 @@
 **100% Synthetic / Zero Real PII or PCI / GDPR & AML Safe**
 
 This dataset models an end-to-end **Payment Fraud, Anti-Money Laundering (AML), and Mule-Ring Detection** pipeline across **6 linked Parquet tables** plus a **DuckDB-verified Agentic Text-to-SQL & Compliance Guardrail Eval (`JSONL`)** companion—designed for:
-* **Multi-Hop Mule-Ring & GNN ("Graph Neural Network") Fraud Detection** (correlated `device_sessions` → `wire_card_transactions` → `aml_sar_alerts` with zero single-table target leakage)
+* **Multi-Hop Mule-Ring & GNN Fraud Detection** (correlated `device_sessions` → `wire_card_transactions` → `aml_sar_alerts` with zero single-table target leakage)
 * **Financial Crime & AML Rule Benchmarking** (realistic benign false-positive storms, structuring/smurfing, account takeover, and crypto on-ramp cash-outs)
 * **Lakehouse & Data Engineering Stress Testing** (25M rows in ZSTD Parquet + `ground_truth.json` + SHA-256 checksums)
 * **Agentic Text-to-SQL & Guardrail Evaluation** (`JSONL` SFT/Eval tasks with exact DuckDB SQL, verified answers, and PCI/AML compliance refusal tests)
@@ -50,16 +50,16 @@ This dataset models an end-to-end **Payment Fraud, Anti-Money Laundering (AML), 
 ## Verified Engineering, Compliance, Behavioral Rules, Measurements & Glossary
 
 ### What This Dataset Solves
-Multi-hop mule-ring detection across device sessions and payment rails, **AML** ("Anti-Money Laundering") / **SAR** ("Suspicious Activity Report") false-positive storm filtering, **KYC** ("Know Your Customer") invariant testing, and **Agentic Text-to-SQL** + compliance guardrail evaluation.
+Multi-hop mule-ring detection across device sessions and payment rails, AML / SAR false-positive storm filtering, KYC invariant testing, and Agentic Text-to-SQL + compliance guardrail evaluation. *(All amounts are normalized to USD across locales; alert density is intentionally enriched for ML triage.)*
 
 ### Verified Engineering & Domain Rules (`0` Violations)
-* **Relational & Integrity Invariants:** `0` orphan **FK** ("Foreign Key") references across all 6 tables (`100,025` sample rows / `25,000,200` full rows), exact **PK** ("Primary Key") uniqueness, and **SHA-256** ("Secure Hash Algorithm 256-bit") checksums in **ZSTD** ("Zstandard Compression") Parquet.
-* **Banking & KYC Compliance Rules:** Unverified KYC accounts (`kyc_verified = 0`) strictly enforce `daily_limit_usd <= 2500`, short tenure (`<= 90` days), and `Checking`/`Savings` only (no `Private Banking`, `Business Operating`, or `Merchant Settlement`); `pep_flag = 1` maps to `High` (`90%`) / `Medium` (`10%`) risk; `Retail` customers hold only `Checking`/`Savings`; `Frozen`, `Dormant`, and over-limit (`amount_usd > daily_limit_usd`) transfers are strictly `Held`/`Reversed` (`0` `Settled`); `0` self-loop transfers (`src_account_id != dst_account_id`); `0` alert-owner mismatches (`aml_sar_alerts.customer_id == accounts.customer_id`); rail-specific overlapping log-normal amounts & fee schedules (`~1%` intentional `NULL` drops on `fee_usd`).
-* **Behavioral & Zero-Leakage Controls:** Shuffled Zipfian hot accounts, permuted `account_id`↔`customer_id` ownership, random household/corporate shared-device pools (`0` adjacent-ID collisions), variable 2–4 hop ring motifs, salted-hash `device_fingerprint` (`FP-xxxxxxxx`, `0.5101` AUC), benign traveler false-positive storms, non-leaking `analyst_disposition`, and uniform random millisecond **UTC** ("Coordinated Universal Time") timestamps. *(Note: The 5 language editions localize facility/region/alert text over the same underlying behavioral schema.)*
+* **Relational & Integrity Invariants:** `0` orphan FK references across all 6 tables (`100,025` sample / `25,000,200` full rows, covering `2025-01-01` to `2025-12-31` in full mode), exact PK uniqueness, and SHA-256 checksums in ZSTD Parquet.
+* **Banking & KYC Compliance Rules:** Unverified KYC accounts (`kyc_verified = 0`) strictly enforce `daily_limit_usd <= 2500`, short tenure (`<= 90` days), and `Checking`/`Savings` only; `pep_flag = 1` maps to `High` (`90%`) / `Medium` (`10%`) risk; `Retail` customers hold only `Checking`/`Savings`; `Frozen`, `Dormant`, and over-limit (`amount_usd > daily_limit_usd`) transfers are strictly `Held`/`Reversed` (`0` `Settled`); `0` self-loops; `0` alert-owner mismatches (`aml_sar_alerts.customer_id == accounts.customer_id`); rail-specific overlapping log-normal amounts & fee schedules (`~1%` intentional `NULL` drops on `fee_usd`).
+* **Behavioral & Zero-Leakage Controls:** Shuffled Zipfian hot accounts, permuted `account_id`↔`customer_id` ownership, random household/corporate shared-device pools (`0` adjacent-ID collisions), variable 2–4 hop ring motifs, salted-hash `device_fingerprint` (`FP-xxxxxxxx`, `0.5101` AUC), benign traveler false-positive storms, non-leaking `analyst_disposition`, and uniform random millisecond UTC timestamps. *(The 5 language editions localize facility/region/alert text over the same behavioral schema.)*
 
 ### Measured Zero-Leakage Benchmark
-* **Single-Table Only (`aml_sar_alerts`):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.7074`**, **PR-AUC** ("Precision-Recall Area Under the Curve") = **`0.0891`**, **Precision@100** ("Precision in Top 100 Ranked Alerts") = **`0.13`**
-* **Temporal `±2h` Cross-Table Join (`aml_sar_alerts` + `device_sessions` + `wire_card_transactions`):** **ROC-AUC** = **`0.9741`**, **PR-AUC** = **`0.4894`**, **Precision@100** = **`0.51`** *(single-feature & per-rail audit: `device_fingerprint=0.5101`, `customer_id=0.5165`, per-rail `amount_usd` `0.5365–0.5933`)*.
+* **Single-Table Only (`aml_sar_alerts`):** ROC-AUC = **`0.7074`**, PR-AUC = **`0.0891`**, Precision@100 = **`0.13`**
+* **Temporal `±2h` Cross-Table Join (`aml_sar_alerts` + `device_sessions` + `wire_card_transactions`):** ROC-AUC = **`0.9741`**, PR-AUC = **`0.4894`**, Precision@100 = **`0.51`** *(single-feature & per-rail audit: `device_fingerprint=0.5101`, `customer_id=0.5165`, per-rail `amount_usd` `0.5365–0.5933`)*.
 
 ### Acronym & Technical Glossary
 * **AML / SAR / KYC / PEP:** "Anti-Money Laundering" / "Suspicious Activity Report" / "Know Your Customer" / "Politically Exposed Person"
